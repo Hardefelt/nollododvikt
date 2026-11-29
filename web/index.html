@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>NollDödvikt</title>
+<style>
+  :root{--bg:#0f1115;--card:#1b1f27;--line:#2a303b;--txt:#eaeef4;--mut:#8b94a3;
+        --acc:#6ea8fe;--ok:#34d399;--no:#f87171;--up:#fbbf24;--down:#a78bfa;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+       min-height:100vh;display:flex;justify-content:center;padding:20px;}
+  #app{width:100%;max-width:430px;display:flex;flex-direction:column;gap:16px;}
+  h1{font-size:22px;letter-spacing:.5px} h1 small{color:var(--mut);font-weight:400;font-size:13px}
+  .step{display:block}.step.hide{display:none}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:12px}
+  label{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--mut)}
+  select,input[type=range]{width:100%;padding:8px;background:var(--bg);border:1px solid var(--line);
+       border-radius:8px;color:var(--txt);font-size:15px}
+  .budget{display:flex;gap:10px;align-items:center;font-variant-numeric:tabular-nums}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{border:1px solid var(--line);border-radius:999px;padding:8px 12px;cursor:pointer;user-select:none;font-size:14px}
+  .chip.on{background:var(--acc);border-color:var(--acc);color:#05131f;font-weight:600}
+  button.primary{background:var(--acc);color:#05131f;border:none;border-radius:10px;padding:13px;
+       font-size:16px;font-weight:700;cursor:pointer}
+  button.primary:disabled{opacity:.4;cursor:default}
+  /* Kort */
+  #card{position:relative;border-radius:18px;background:linear-gradient(160deg,#232a35,#181c24);
+       border:1px solid var(--line);min-height:340px;display:flex;flex-direction:column;
+       align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center;touch-action:none;}
+  .emoji{font-size:72px}
+  .name{font-size:22px;font-weight:700}
+  .price{color:var(--acc);font-weight:600;font-size:18px}
+  .karn{color:var(--mut);font-size:14px}
+  .hint{color:var(--mut);font-size:12px;text-align:center;line-height:1.5}
+  .hint b{color:var(--txt)}
+  /* Konfidens */
+  .meter{height:8px;background:var(--bg);border-radius:99px;overflow:hidden;border:1px solid var(--line)}
+  .meter i{display:block;height:100%;width:0%;background:linear-gradient(90deg,var(--ok),var(--acc));transition:width .3s}
+  .meterrow{display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}
+  #sweepcount{color:var(--txt);font-weight:600}
+  /* Svepknappar */
+  .swipes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  .sw{border:none;border-radius:10px;padding:12px 4px;font-size:13px;font-weight:700;cursor:pointer;color:#0b0e14}
+  .sw.r{background:var(--ok)} .sw.l{background:var(--no)} .sw.u{background:var(--up)} .sw.d{background:var(--down)}
+  /* Resultat */
+  .res{display:flex;flex-direction:column;gap:10px}
+  .res .item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;gap:12px;align-items:center}
+  .res .item .r-emoji{font-size:32px}
+  .res .item .r-tit{font-weight:700}
+  .res .item .r-p{color:var(--acc);font-size:14px}
+  .res .item .r-boost{color:var(--mut);font-size:13px;margin-top:4px}
+  .res .item .r-boost b{color:var(--ok)}
+  .adj{display:flex;gap:8px;flex-wrap:wrap}
+  .adj button{flex:1;min-width:150px;padding:10px;border-radius:10px;border:1px solid var(--line);
+       background:var(--bg);color:var(--txt);cursor:pointer;font-size:14px}
+  .tag{font-size:11px;background:var(--bg);color:var(--mut);padding:3px 8px;border-radius:99px;border:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div id="app">
+  <h1>🎁 NollDödvikt <small>presentoptimerare</small></h1>
+
+  <!-- STEG 1 -->
+  <div id="step1" class="step panel">
+    <div>
+      <label>Budget, kr/artikel</label>
+      <div class="budget">
+        <input type="range" id="bmin" min="0" max="5000" step="50" value="0">
+        <span id="bminV" class="tag">0</span>
+        <input type="range" id="bmax" min="0" max="5000" step="50" value="2500">
+        <span id="bmaxV" class="tag">2500</span>
+      </div>
+    </div>
+    <div>
+      <label>Relation</label>
+      <select id="rel">
+        <option value="partner">Partner</option>
+        <option value="familj">Familj</option>
+        <option selected value="van">Vän</option>
+        <option value="kollega">Kollega</option>
+      </select>
+    </div>
+    <div>
+      <label>Dina superkrafter</label>
+      <div class="chips">
+        <button class="chip" data-k="transport">🚚 Bil/Frakt</button>
+        <button class="chip" data-k="research">🔍 Nörd-research</button>
+        <button class="chip" data-k="competence">🛠️ Händig/Tech</button>
+        <button class="chip" data-k="person">🎉 Upplevelse ihop</button>
+      </div>
+    </div>
+    <button class="primary" id="startBtn">Börja svepa ›</button>
+  </div>
+
+  <!-- STEG 2 -->
+  <div id="step2" class="step">
+    <div class="panel">
+      <div class="meterrow"><span>Träffsäkerhet</span><span><span id="sweepcount">0</span> svep</span></div>
+      <div class="meter"><i id="pos"></i></div>
+    </div>
+    <div id="card" class="panel">
+      <div class="emoji" id="cEmoji">…</div>
+      <div class="name" id="cName">Laddar</div>
+      <div class="price" id="cPrice"></div>
+      <div class="karn" id="cKarn"></div>
+    </div>
+    <div class="hint">
+      <b>Dra upp</b> Har redan · <b>Dra höger</b> Klockrent · <b>Dra vänster</b> Nej · <b>Dra ner</b> Vet ej
+    </div>
+    <div class="swipes">
+      <button class="sw u" data-dir="up">▲ Har redan</button>
+      <button class="sw l" data-dir="left">✗ Nej</button>
+      <button class="sw r" data-dir="right">✓ Klockrent</button>
+      <button class="sw d" data-dir="down">? Vet ej</button>
+    </div>
+  </div>
+
+  <!-- STEG 3 -->
+  <div id="step3" class="step">
+    <div class="meterrow"><span>Dina toppförslag</span><button class="tag" id="restart" style="cursor:pointer">↺ Börja om</button></div>
+    <div class="res" id="results"></div>
+    <div class="adj">
+      <button id="adjp">🧹 Gör det mindre praktiskt</button>
+      <button id="adjr">🛡️ Sänk risknivån</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+let sid = null, card = null, conf = 0, sweeps = 0, supers = new Set();
+
+document.querySelectorAll('.chip').forEach(b => b.onclick = () => {
+  const k = b.dataset.k; const on = b.classList.toggle('on');
+  on ? supers.add(k) : supers.delete(k);
+  b.style.borderColor = on ? 'var(--acc)' : '';
+});
+
+const bmin = $('bmin'), bmax = $('bmax');
+function syncBudget(){ $('bminV').textContent = +bmin.value; $('bmaxV').textContent = +bmax.value;
+  if (+bmin.value >= +bmax.value){ bmax.value = Math.min(5000, +bmin.value + 200); } }
+bmin.oninput = bmax.oninput = syncBudget; syncBudget();
+
+async function api(path, body){ const r = await fetch(path, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)});
+  if(!r.ok){ const e = await r.json().catch(()=>({})); throw new Error(e.detail||'api-fel'); } return r.json(); }
+const get = async path => { const r = await fetch(path); if(!r.ok) throw new Error('api-fel'); return r.json(); };
+
+function setConf(c){ conf = c; $('pos').style.width = Math.max(0, Math.min(100, c*100)) + '%'; }
+
+function show(el){ ['step1','step2','step3'].forEach(s => $(s).classList.toggle('hide', s!==el)); }
+
+function renderCard(c){ card = c; if(!c){ $('step2').classList.add('hide'); loadResults(); return; }
+  $('cEmoji').textContent = c.emoji; $('cName').textContent = c.name;
+  $('cPrice').textContent = '≈ ' + c.price_mid + ' kr'; $('cKarn').textContent = c.karnytta; }
+
+async function start(){
+  const req = { budget_min:+bmin.value, budget_max:+bmax.value, relation:$('rel').value, superpowers:[...supers] };
+  const res = await api('/api/session', req);
+  sid = res.session_id; sweeps = 0; $('sweepcount').textContent = sweeps; setConf(res.confidence || 0);
+  show('step2'); renderCard(res.next_card);
+}
+
+async function swipe(dir){
+  if(!card) return;
+  const res = await api(`/api/session/${sid}/swipe`, {card_id: card.id, direction: dir});
+  sweeps = res.n_sweeps; $('sweepcount').textContent = sweeps; setConf(res.confidence);
+  if(res.done){ loadResults(); } else { renderCard(res.next_card); }
+}
+
+async function loadResults(){
+  const res = await get(`/api/session/${sid}/results`);
+  const box = $('results'); box.innerHTML='';
+  res.items.forEach(it => { const d = document.createElement('div'); d.className='item';
+    d.innerHTML = `<div class="r-emoji">${it.emoji}</div><div style="flex:1">
+      <div class="r-tit">${it.name}</div><div class="r-p">≈ ${it.price_mid} kr · överskott ${it.surplus}</div>
+      <div class="r-boost"><b>Boost:</b> ${it.boost}</div></div>`;
+    box.appendChild(d); });
+  show('step3');
+}
+
+async function adjust(mode){ const res = await api(`/api/session/${sid}/adjust`, {mode});
+  const box = $('results'); box.innerHTML='';
+  res.items.forEach(it => { const d = document.createElement('div'); d.className='item';
+    d.innerHTML = `<div class="r-emoji">${it.emoji}</div><div style="flex:1">
+      <div class="r-tit">${it.name}</div><div class="r-p">≈ ${it.price_mid} kr · överskott ${it.surplus}</div>
+      <div class="r-boost"><b>Boost:</b> ${it.boost}</div></div>`; box.appendChild(d); });
+}
+
+document.querySelectorAll('.sw').forEach(b => b.onclick = () => swipe(b.dataset.dir));
+$('startBtn').onclick = start;
+$('adjp').onclick = () => adjust('less_practical');
+$('adjr').onclick = () => adjust('lower_risk');
+$('restart').onclick = () => show('step1');
+
+// 4-vägs svep med Pointer Events
+const cardEl = $('card'); let sx=0, sy=0, o=false, dragging=false;
+cardEl.addEventListener('pointerdown', e => { o=true; sx=e.clientX; sy=e.clientY; dragging=false; cardEl.setPointerCapture(e.pointerId); });
+cardEl.addEventListener('pointermove', e => { if(!o) return; const dx=e.clientX-sx, dy=e.clientY-sy;
+  dragging = (Math.abs(dx)+Math.abs(dy)>15); 
+  cardEl.style.transform = dragging ? `translate(${dx*0.4}px, ${dy*0.4}px) rotate(${dx*0.05}deg)` : ''; });
+cardEl.addEventListener('pointerup', e => { if(!o) return; o=false; cardEl.style.transform='';
+  if(!dragging) return; const dx=e.clientX-sx, dy=e.clientY-sy; const T=45;
+  if(Math.abs(dx)>Math.abs(dy)){ if(dx> T) swipe('right'); else if(dx< -T) swipe('left'); }
+  else { if(dy> T) swipe('down'); else if(dy< -T) swipe('up'); } });
+// tangentbords-fallback
+window.addEventListener('keydown', e => {
+  if($('step2').classList.contains('hide')) return;
+  if(e.key==='ArrowRight') swipe('right'); if(e.key==='ArrowLeft') swipe('left');
+  if(e.key==='ArrowUp') swipe('up'); if(e.key==='ArrowDown') swipe('down');
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+[project]
+name = "nolldodvikt"
+version = "1.0.0"
+description = "Presentoptimerare — minimerar dödvikt vid presentköp"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pydantic>=2",
+    "fastapi",
+    "uvicorn",
+    "httpx",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
