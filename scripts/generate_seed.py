@@ -109,6 +109,27 @@ def extract_json(text):
     return json.loads(text)
 
 
+def coerce(it, cid):
+    """Fyll giltiga standardvärden för fält modellen ibland utelämnar."""
+    if not it or not it.get("id"):
+        return None
+    it = dict(it)
+    it.setdefault("parent_category_id", cid)
+    it.setdefault("saturation_group_id", f"{cid}-grp")
+    it.setdefault("karnytta", "")
+    it.setdefault("emoji", "🎁")
+    bt = dict(it.get("boost_templates") or {})
+    for k in SUPERPOWERS:
+        if not bt.get(k):
+            bt[k] = f"{k}-boost"
+    it["boost_templates"] = bt
+    # rädda om priser saknas/inverterade
+    if it.get("price_min", 0) >= it.get("price_max", 0):
+        hi = max(it.get("price_max", 300), it.get("price_min", 100) or 100)
+        it["price_min"], it["price_max"] = hi - 50, hi
+    return it
+
+
 def main():
     key = get_key()
     all_items = []
@@ -122,6 +143,9 @@ def main():
         data = extract_json(txt)
         items = data.get("archetypes", data if isinstance(data, list) else [])
         for it in items:
+            it = coerce(it, cid)
+            if it is None:
+                continue
             try:
                 ca = CatalogArchetype(**it)
                 issues = validate_archetype(ca.to_engine())

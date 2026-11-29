@@ -1,10 +1,16 @@
 """Tester för catalog/schema.py & catalog/validate.py (spec 3.0 sanity check)."""
+import os
+
 import pytest
 
 from catalog.schema import CatalogArchetype, CatalogFile
 from catalog.validate import validate_archetype, spot_check_transport_competence
+from catalog.loader import load_catalog
 from engine.catalog_model import Archetype
 from engine.constants import N_DIMS
+
+SEED = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                    "data", "seed_archetypes.json")
 
 
 def make_schema(**over):
@@ -58,6 +64,23 @@ class TestValidate:
         a = make_schema().to_engine()
         a.boost_templates["person"] = ""
         assert any("boost_templates" in i for i in validate_archetype(a))
+
+
+class TestSeedIntegrity:
+    """Spec 4.4 — appen måste köras direkt utan nycklar på seed-filen."""
+
+    def test_seed_exists_with_at_least_100(self):
+        assert os.path.exists(SEED), "kör scripts/generate_seed.py först"
+        cat = load_catalog(SEED)
+        assert len(cat) >= 100
+
+    def test_seed_passes_sanity(self):
+        if not os.path.exists(SEED):
+            pytest.skip("seed saknas")
+        cat = load_catalog(SEED)
+        issues = [j for p in cat for j in validate_archetype(p)]
+        assert issues == [], f"seed-brister: {issues[:5]}"
+        assert spot_check_transport_competence(cat)
 
 
 class TestSpotCheck:

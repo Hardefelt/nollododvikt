@@ -1,0 +1,4038 @@
+{
+ "version": "1.0",
+ "archetypes": [
+  {
+   "id": "cid-1",
+   "name": "Kockkniv 20cm",
+   "emoji": "🔪",
+   "karnytta": "Grundverktyget för all matlagning, används dagligen för hackning, skivning och strimling av grönsaker, kött och fisk.",
+   "interest": [
+    0.95,
+    0.1,
+    0.85,
+    0.4,
+    0.3,
+    0.2,
+    0.15
+   ],
+   "value_potential": [
+    0.05,
+    0.4,
+    0.75,
+    0.8
+   ],
+   "friction_risk": [
+    0.1,
+    0.3
+   ],
+   "ownership_saturation_prior": 0.85,
+   "price_min": 400.0,
+   "price_max": 3500.0,
+   "parent_category_id": "kok",
+   "saturation_group_id": "kok-kniv-bas",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa hur balansen känns i handen och låt mottagaren prova ett provsvar.",
+    "research": "Förklara skillnaden mellan japansk och tysk slipning samt underhållstips.",
+    "competence": "Demonstrera korrekt knivteknik och hur man håller fingertopparna säkert.",
+    "person": "Berätta varför just denna kniv passar mottagarens matlagningsstil och favoriträtter."
+   }
+  },
+  {
+   "id": "cid-2",
+   "name": "Gjutjärnspanna",
+   "emoji": "🍳",
+   "karnytta": "Mångsidig panna för stekning, ugnsmatlagning och långkok som håller värmen perfekt och utvecklar naturlig non-stick över tid.",
+   "interest": [
+    0.9,
+    0.15,
+    0.75,
+    0.65,
+    0.45,
+    0.3,
+    0.25
+   ],
+   "value_potential": [
+    0.1,
+    0.5,
+    0.7,
+    0.75
+   ],
+   "friction_risk": [
+    0.25,
+    0.15
+   ],
+   "ownership_saturation_prior": 0.45,
+   "price_min": 350.0,
+   "price_max": 1800.0,
+   "parent_category_id": "kok",
+   "saturation_group_id": "kok-panna-special",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Lyft pannan tillsammans och känn tyngden som garanterar jämn värmefördelning.",
+    "research": "Förklara inbränningsprocessen och hur pannan blir bättre med åren.",
+    "competence": "Visa hur man vårdar gjutjärn och varför den aldrig får diskas.",
+    "person": "Beskriv hur denna panna blir en livslång följeslagare i köket."
+   }
+  },
+  {
+   "id": "cid-3",
+   "name": "Mandolin/Japansk grönsakssvarv",
+   "emoji": "🥒",
+   "karnytta": "Precision-verktyg för perfekt tunna, jämna skivor av grönsaker, frukt och rotfrukter för gratänger, sallader och chips.",
+   "interest": [
+    0.75,
+    0.25,
+    0.8,
+    0.7,
+    0.6,
+    0.4,
+    0.35
+   ],
+   "value_potential": [
+    0.15,
+    0.45,
+    0.65,
+    0.55
+   ],
+   "friction_risk": [
+    0.2,
+    0.25
+   ],
+   "ownership_saturation_prior": 0.25,
+   "price_min": 250.0,
+   "price_max": 1200.0,
+   "parent_category_id": "kok",
+   "saturation_group_id": "kok-prep-special",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Demonstrera en perfekt tunn skiva och låt mottagaren känna på precisionen.",
+    "research": "Visa de olika insatserna och vilka tjocklekar som passar olika rätter.",
+    "competence": "Förklara säkerhetsgrepp och hur man använder skyddshandske korrekt.",
+    "person": "Peka på hur verktyget öppnar nya möjligheter för mottagarens favoritgrönsaker."
+   }
+  },
+  {
+   "id": "cid-4",
+   "name": "Termometer (stektemperatur digital)",
+   "emoji": "🌡️",
+   "karnytta": "Ger exakt kontroll över kötts innertemperatur för perfekt rosa entrecôte, saftig kyckling och säker tillagning.",
+   "interest": [
+    0.8,
+    0.65,
+    0.85,
+    0.2,
+    0.7,
+    0.15,
+    0.3
+   ],
+   "value_potential": [
+    0.1,
+    0.7,
+    0.8,
+    0.5
+   ],
+   "friction_risk": [
+    0.05,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.35,
+   "price_min": 150.0,
+   "price_max": 800.0,
+   "parent_category_id": "kok",
+   "saturation_group_id": "kok-precision",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa displayen och hur snabbt den ger exakt avläsning.",
+    "research": "Gå igenom temperaturguiden för olika köttsorter och tillagningsgrader.",
+    "competence": "Förklara var i köttet man sticker och varför gissningar aldrig fungerar.",
+    "person": "Berätta hur detta slutar mottagarens frustration med överkokta eller råa rätter."
+   }
+  },
+  {
+   "id": "cid-5",
+   "name": "Mortelvåg med skål",
+   "emoji": "🥣",
+   "karnytta": "Traditionellt verktyg för att krossa och mala kryddor, vitlök, nötter och örter till färska paston och kryddblandningar.",
+   "interest": [
+    0.85,
+    0.05,
+    0.6,
+    0.8,
+    0.4,
+    0.55,
+    0.4
+   ],
+   "value_potential": [
+    0.15,
+    0.35,
+    0.55,
+    0.7
+   ],
+   "friction_risk": [
+    0.3,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.4,
+   "price_min": 200.0,
+   "price_max": 1500.0,
+   "parent_category_id": "kok",
+   "saturation_group_id": "kok-kryddverktyg",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Låt mottagaren känna tyngden och prova att krossa några kryddor.",
+    "research": "Förklara skillnaden mellan marmor, granit och trä för olika användningar.",
+    "competence": "Visa tekniken för effektiv krossning och varför färskmalet alltid är bättre.",
+    "person": "Koppla verktyget till mottagarens kärlek för autentiska smaker och hantverk."
+   }
+  },
+  {
+   "id": "cid-6",
+   "name": "Mikrofiberhandduk köksset",
+   "emoji": "🧻",
+   "karnytta": "Professionella kökshanddukar som torkar utan ludd, är supervåtabsorberande och håller för hundratals tvättar.",
+   "interest": [
+    0.7,
+    0.1,
+    0.95,
+    0.3,
+    0.2,
+    0.1,
+    0.5
+   ],
+   "value_potential": [
+    0.05,
+    0.25,
+    0.4,
+    0.45
+   ],
+   "friction_risk": [
+    0.05,
+    0.05
+   ],
+   "ownership_saturation_prior": 0.15,
+   "price_min": 120.0,
+   "price_max": 450.0,
+   "parent_category_id": "kok",
+   "saturation_group_id": "kok-forbruk",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa absorptionsförmågan genom att droppa vatten och torka omedelbart.",
+    "research": "Förklara varför mikrofiber är överlägset bomull för köksbruk.",
+    "competence": "Demonstrera hur man använder olika handdukar för disk, torkning och polering.",
+    "person": "Berätta hur detta höjer köksrutinerna från vardagligt till professionellt."
+   }
+  },
+  {
+   "id": "cid-7",
+   "name": "Brynpanna kolstål",
+   "emoji": "🥘",
+   "karnytta": "Lätt panna med snabb värmerespons, perfekt för wok-liknande tillagning, omeletter och snabba stek på hög värme.",
+   "interest": [
+    0.88,
+    0.2,
+    0.7,
+    0.5,
+    0.55,
+    0.35,
+    0.3
+   ],
+   "value_potential": [
+    0.12,
+    0.5,
+    0.7,
+    0.65
+   ],
+   "friction_risk": [
+    0.15,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.3,
+   "price_min": 300.0,
+   "price_max": 1400.0,
+   "parent_category_id": "kok",
+   "saturation_group_id": "kok-panna-special",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa hur lätt pannan är jämfört med gjutjärn men med liknande egenskaper.",
+    "research": "Förklara patineringsprocessen och varför kockar föredrar kolstål.",
+    "competence": "Demonstrera rätt värme och hur man undviker att mat fastnar.",
+    "person": "Koppla pannan till mottagarens intresse för snabb, intensiv matlagning."
+   }
+  },
+  {
+   "id": "cid-8",
+   "name": "Brödkniv vågslip 23cm",
+   "emoji": "🍞",
+   "karnytta": "Specialiserad kniv med vågslipning som skär genom brödskorpor utan att krossa mjukt bröd, även perfekt för tomater.",
+   "interest": [
+    0.75,
+    0.05,
+    0.8,
+    0.35,
+    0.25,
+    0.15,
+    0.2
+   ],
+   "value_potential": [
+    0.05,
+    0.3,
+    0.5,
+    0.6
+   ],
+   "friction_risk": [
+    0.1,
+    0.15
+   ],
+   "ownership_saturation_prior": 0.65,
+   "price_min": 250.0,
+   "price_max": 1800.0,
+   "parent_category_id": "kok",
+   "saturation_group_id": "kok-kniv-special",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Skär en perfekt brödskiva och visa hur vågorna arbetar.",
+    "research": "Förklara varför vågslipning är överlägsen för skorpiga ytor.",
+    "competence": "Visa sågteknik utan tryck och hur man behåller brödets struktur.",
+    "person": "Berätta hur detta gör hembakat bröd och färska tomater rättvisa."
+   }
+  },
+  {
+   "id": "cid-9",
+   "name": "Silikon bakmattor (set)",
+   "emoji": "📐",
+   "karnytta": "Återanvändbara mattor som ersätter bakplåtspapper, ger non-stick, jämn värme och kan användas tusentals gånger.",
+   "interest": [
+    0.65,
+    0.15,
+    0.9,
+    0.4,
+    0.3,
+    0.2,
+    0.45
+   ],
+   "value_potential": [
+    0.1,
+    0.4,
+    0.5,
+    0.5
+   ],
+   "friction_risk": [
+    0.15,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.2,
+   "price_min": 150.0,
+   "price_max": 500.0,
+   "parent_category_id": "kok",
+   "saturation_group_id": "kok-bakning",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa hur mattan rullas ut och ligger perfekt plant på plåten.",
+    "research": "Förklara temperaturtoleransen och hur mycket bakplåtspapper som sparas.",
+    "competence": "Demonstrera hur man tvättar och förvarar mattorna optimalt.",
+    "person": "Koppla till mottagarens miljömedvetenhet och kärlek för bakning."
+   }
+  },
+  {
+   "id": "cid-10",
+   "name": "Sous vide-termostav",
+   "emoji": "♨️",
+   "karnytta": "Precisionsinstrument som håller vattenbad på exakt temperatur för perfekt tillagning av kött, fisk och grönsaker.",
+   "interest": [
+    0.85,
+    0.85,
+    0.6,
+    0.3,
+    0.9,
+    0.7,
+    0.5
+   ],
+   "value_potential": [
+    0.2,
+    0.85,
+    0.8,
+    0.6
+   ],
+   "friction_risk": [
+    0.3,
+    0.4
+   ],
+   "ownership_saturation_prior": 0.12,
+   "price_min": 800.0,
+   "price_max": 2500.0,
+   "parent_category_id": "kok",
+   "saturation_group_id": "kok-precision-tech",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa displayen och hur enkelt man ställer in exakt temperatur och tid.",
+    "research": "Förklara vetenskapen bakom sous vide och varför resultatet är oöverträffat.",
+    "competence": "Demonstrera vakuumförsegling och ge tre startrecept för omedelbar framgång.",
+    "person": "Beskriv hur detta matchar mottagarens nyfikenhet på modernare matlagningsteknik."
+   }
+  },
+  {
+   "id": "kaffete-cid-1",
+   "name": "Espressomaskin för hemmabruk",
+   "emoji": "☕",
+   "karnytta": "Ger möjlighet att brygga barista-kvalitet hemma med precision och kontroll över temperatur och tryck.",
+   "interest": [
+    0.6,
+    0.8,
+    0.5,
+    0.7,
+    0.7,
+    0.6,
+    0.8
+   ],
+   "value_potential": [
+    0.3,
+    0.7,
+    0.6,
+    0.8
+   ],
+   "friction_risk": [
+    0.7,
+    0.4
+   ],
+   "ownership_saturation_prior": 0.15,
+   "price_min": 3500.0,
+   "price_max": 15000.0,
+   "parent_category_id": "kaffete",
+   "saturation_group_id": "kaffete-bryggning",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Leverera maskinen personligen och hjälp till att ställa in den på plats.",
+    "research": "Visa tre YouTube-tutorials om espressobryggningsteknik som du själv testat.",
+    "competence": "Demonstrera hur man ångvispar mjölk och brygger en perfekt espresso direkt.",
+    "person": "Berätta varför just denna maskin passar mottagarens morgonrutiner och smakpreferenser."
+   }
+  },
+  {
+   "id": "kaffete-cid-2",
+   "name": "Kaffekvarn med koniska stålknivar",
+   "emoji": "⚙️",
+   "karnytta": "Maler bönor jämnt och konsekvent vilket är avgörande för smak och extraktion i varje bryggmetod.",
+   "interest": [
+    0.4,
+    0.7,
+    0.6,
+    0.5,
+    0.8,
+    0.3,
+    0.6
+   ],
+   "value_potential": [
+    0.2,
+    0.8,
+    0.7,
+    0.7
+   ],
+   "friction_risk": [
+    0.3,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.25,
+   "price_min": 800.0,
+   "price_max": 4500.0,
+   "parent_category_id": "kaffete",
+   "saturation_group_id": "kaffete-bryggning",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Packa kvarnen med skyddande material och inkludera en liten påse premiumkaffe.",
+    "research": "Dela en jämförelsetabell över malningsgrader för olika bryggmetoder.",
+    "competence": "Visa skillnaden mellan förmalda bönor och nymalda genom en lukt- och smakdemo.",
+    "person": "Förklara hur kvarnen kommer förvandla den kaffe mottagaren redan dricker dagligen."
+   }
+  },
+  {
+   "id": "kaffete-cid-3",
+   "name": "Gussejärns tekanna med infuser",
+   "emoji": "🫖",
+   "karnytta": "Behåller värme exceptionellt länge och ger jämn temperatur för optimal teextraktion med elegant estetik.",
+   "interest": [
+    0.3,
+    0.2,
+    0.5,
+    0.9,
+    0.4,
+    0.7,
+    0.7
+   ],
+   "value_potential": [
+    0.1,
+    0.4,
+    0.3,
+    0.9
+   ],
+   "friction_risk": [
+    0.5,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.12,
+   "price_min": 600.0,
+   "price_max": 2500.0,
+   "parent_category_id": "kaffete",
+   "saturation_group_id": "kaffete-te",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Presentera kannan på ett träbricka med en provportion premiumte bredvid.",
+    "research": "Inkludera en guide om japansk teceremoni och bryggtemperaturer för olika tesorter.",
+    "competence": "Demonstrera hur man värmer kannan och brygger te med perfekt timing.",
+    "person": "Koppla kannan till mottagarens intresse för meditation, design eller hälsa."
+   }
+  },
+  {
+   "id": "kaffete-cid-4",
+   "name": "Precision-vattenkokare med temperaturkontroll",
+   "emoji": "🌡️",
+   "karnytta": "Värmer vatten till exakt rätt temperatur för olika te- och kaffesorter vilket maximerar smak och arom.",
+   "interest": [
+    0.5,
+    0.9,
+    0.7,
+    0.6,
+    0.9,
+    0.4,
+    0.5
+   ],
+   "value_potential": [
+    0.2,
+    0.8,
+    0.7,
+    0.6
+   ],
+   "friction_risk": [
+    0.3,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.08,
+   "price_min": 700.0,
+   "price_max": 2000.0,
+   "parent_category_id": "kaffete",
+   "saturation_group_id": "kaffete-bryggning",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Demonstrera kokaren genom att brygga en kopp tillsammans vid överlämningen.",
+    "research": "Ge ett laminerat temperaturdiagram för grönt, vitt, svart te och pour-over-kaffe.",
+    "competence": "Visa hur 5 graders skillnad påverkar smaken genom en jämförande provning.",
+    "person": "Förklara hur detta löser frustration över bränt te eller surt kaffe."
+   }
+  },
+  {
+   "id": "kaffete-cid-5",
+   "name": "Pour-over kaffebryggarset med filter",
+   "emoji": "💧",
+   "karnytta": "Ger full kontroll över bryggprocessen med elegant ritualistisk metod som framhäver kaffebönas nyanser.",
+   "interest": [
+    0.4,
+    0.5,
+    0.4,
+    0.8,
+    0.6,
+    0.8,
+    0.6
+   ],
+   "value_potential": [
+    0.1,
+    0.5,
+    0.6,
+    0.8
+   ],
+   "friction_risk": [
+    0.2,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.2,
+   "price_min": 300.0,
+   "price_max": 1200.0,
+   "parent_category_id": "kaffete",
+   "saturation_group_id": "kaffete-bryggning",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Inkludera 100 filter och en påse single-origin-kaffe redo att brygga.",
+    "research": "Dela James Hoffmanns pour-over-guide och en timer-app för perfekt timing.",
+    "competence": "Brygga en kopp tillsammans och förklara bloom-fasen och hälltekniken live.",
+    "person": "Koppla bryggningens mindfulness-aspekt till mottagarens morgonrutiner eller stressnivå."
+   }
+  },
+  {
+   "id": "kaffete-cid-6",
+   "name": "Löste-sortiment med premiumte",
+   "emoji": "🍃",
+   "karnytta": "Erbjuder upptäcktsresa genom världens testilar med autentiska lösa blad som ger rikare smak än tepåsar.",
+   "interest": [
+    0.2,
+    0.1,
+    0.3,
+    0.7,
+    0.3,
+    0.9,
+    0.9
+   ],
+   "value_potential": [
+    0.4,
+    0.6,
+    0.2,
+    0.9
+   ],
+   "friction_risk": [
+    0.1,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.3,
+   "price_min": 400.0,
+   "price_max": 1500.0,
+   "parent_category_id": "kaffete",
+   "saturation_group_id": "kaffete-te",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Arrangera tesortimentet i en vacker låda med handskrivna beskrivningar av varje sort.",
+    "research": "Inkludera en smakkarta och berättelser om varje tes ursprung och tradition.",
+    "competence": "Brygga två kontrasterande tesorter tillsammans och förklara deras karaktärer.",
+    "person": "Välj sorter baserat på mottagarens smakpreferenser eller nyfikenhet på specifika kulturer."
+   }
+  },
+  {
+   "id": "kaffete-cid-7",
+   "name": "Mjölkskummare elektrisk",
+   "emoji": "🥛",
+   "karnytta": "Skapar krämigt mikro-skum för cappuccino och latte hemma utan dyr espressomaskin med ångpipa.",
+   "interest": [
+    0.5,
+    0.6,
+    0.8,
+    0.5,
+    0.4,
+    0.4,
+    0.7
+   ],
+   "value_potential": [
+    0.1,
+    0.3,
+    0.5,
+    0.6
+   ],
+   "friction_risk": [
+    0.2,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.35,
+   "price_min": 250.0,
+   "price_max": 900.0,
+   "parent_category_id": "kaffete",
+   "saturation_group_id": "kaffete-tillbehor",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Ta med havremjölk och visa hur man gör barista-skum direkt.",
+    "research": "Dela tips om vilka mjölkalternativ som skummar bäst och varför.",
+    "competence": "Demonstrera skillnaden mellan varmt och kallt skum för olika drycker.",
+    "person": "Förklara hur detta gör mottagarens hemmakafé lika bra som deras favoritkafé."
+   }
+  },
+  {
+   "id": "kaffete-cid-8",
+   "name": "Kaffebönsortiment från olika ursprung",
+   "emoji": "🌍",
+   "karnytta": "Ger smakresa genom olika rostprofiler och terroir som utbildar gommen och hittar nya favoriter.",
+   "interest": [
+    0.3,
+    0.2,
+    0.4,
+    0.6,
+    0.5,
+    0.9,
+    0.9
+   ],
+   "value_potential": [
+    0.3,
+    0.7,
+    0.3,
+    0.9
+   ],
+   "friction_risk": [
+    0.1,
+    0.3
+   ],
+   "ownership_saturation_prior": 0.4,
+   "price_min": 350.0,
+   "price_max": 1200.0,
+   "parent_category_id": "kaffete",
+   "saturation_group_id": "kaffete-forbrukning",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Presentera bönorna i en träask med smakprofiler och rostdatum synliga.",
+    "research": "Inkludera en smakkarta och guide till cupping-teknik för hemmabruk.",
+    "competence": "Brygga en sort tillsammans och diskutera smaknoter och eftersmak metodiskt.",
+    "person": "Välj ursprung baserat på mottagarens nuvarande favoriter eller nyfikenhet på nya smaker."
+   }
+  },
+  {
+   "id": "tech-cid-1",
+   "name": "Trådlösa hörlurar",
+   "emoji": "🎧",
+   "karnytta": "Ljudfrihet utan sladdar för pendling, träning och fokusarbete",
+   "interest": [
+    0.1,
+    0.9,
+    0.7,
+    0.6,
+    0.5,
+    0.8,
+    0.4
+   ],
+   "value_potential": [
+    0.9,
+    0.3,
+    0.4,
+    0.7
+   ],
+   "friction_risk": [
+    0.1,
+    0.3
+   ],
+   "ownership_saturation_prior": 0.65,
+   "price_min": 400.0,
+   "price_max": 3500.0,
+   "parent_category_id": "tech",
+   "saturation_group_id": "tech-audio",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Berätta om ljudkvaliteten under din egen pendling med dessa",
+    "research": "Förklara vilka ljudprofiler som passar olika musikgenrer",
+    "competence": "Visa hur man optimerar batteritid och Bluetooth-koppling",
+    "person": "Dela vilka poddar du lyssnar på med just dessa"
+   }
+  },
+  {
+   "id": "tech-cid-2",
+   "name": "Smart väckarklocka med ljussimulering",
+   "emoji": "⏰",
+   "karnytta": "Mjuk väckning med gryningsljus för bättre sömnkvalitet",
+   "interest": [
+    0.1,
+    0.6,
+    0.8,
+    0.7,
+    0.4,
+    0.7,
+    0.6
+   ],
+   "value_potential": [
+    0.2,
+    0.6,
+    0.5,
+    0.8
+   ],
+   "friction_risk": [
+    0.2,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.15,
+   "price_min": 600.0,
+   "price_max": 2000.0,
+   "parent_category_id": "tech",
+   "saturation_group_id": "tech-sleep",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Beskriv hur dina egna morgnar förändrades med gradvis ljusväckning",
+    "research": "Förklara vetenskapen bakom cirkadianska rytmer och ljusterapi",
+    "competence": "Visa hur man ställer in perfekta väckningsprofiler",
+    "person": "Dela din morgonrutin från första ljusstrålen till frukost"
+   }
+  },
+  {
+   "id": "tech-cid-3",
+   "name": "Mekaniskt tangentbord",
+   "emoji": "⌨️",
+   "karnytta": "Precision och taktil feedback för skrivintensivt arbete",
+   "interest": [
+    0.0,
+    0.9,
+    0.6,
+    0.7,
+    0.8,
+    0.5,
+    0.3
+   ],
+   "value_potential": [
+    0.3,
+    0.7,
+    0.8,
+    0.6
+   ],
+   "friction_risk": [
+    0.4,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.25,
+   "price_min": 800.0,
+   "price_max": 3000.0,
+   "parent_category_id": "tech",
+   "saturation_group_id": "tech-input",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Demonstrera skillnaden i skrivkänsla mot vanliga tangentbord",
+    "research": "Förklara olika switchtyper och deras unika ljudprofiler",
+    "competence": "Visa hur man anpassar keycaps och programmerbar layout",
+    "person": "Berätta varför du valde just din switchtyp för ditt skrivande"
+   }
+  },
+  {
+   "id": "tech-cid-4",
+   "name": "USB-C hubb med flera portar",
+   "emoji": "🔌",
+   "karnytta": "Expandera anslutningar för laptop med begränsade portar",
+   "interest": [
+    0.0,
+    0.8,
+    0.9,
+    0.3,
+    0.5,
+    0.2,
+    0.2
+   ],
+   "value_potential": [
+    0.4,
+    0.5,
+    0.7,
+    0.3
+   ],
+   "friction_risk": [
+    0.2,
+    0.4
+   ],
+   "ownership_saturation_prior": 0.45,
+   "price_min": 300.0,
+   "price_max": 1500.0,
+   "parent_category_id": "tech",
+   "saturation_group_id": "tech-connectivity",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa hur du kopplar in alla dina enheter samtidigt",
+    "research": "Förklara skillnaden mellan USB-C specifikationer och wattage",
+    "competence": "Demonstrera optimal kabelhantering och portprioritet",
+    "person": "Beskriv din arbetsplatssetup och vilka enheter du kopplar"
+   }
+  },
+  {
+   "id": "tech-cid-5",
+   "name": "Luftfuktare med hygrostat",
+   "emoji": "💨",
+   "karnytta": "Optimal luftfuktighet för hälsa och växternas välmående",
+   "interest": [
+    0.1,
+    0.5,
+    0.8,
+    0.5,
+    0.3,
+    0.6,
+    0.5
+   ],
+   "value_potential": [
+    0.3,
+    0.6,
+    0.5,
+    0.7
+   ],
+   "friction_risk": [
+    0.3,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.2,
+   "price_min": 400.0,
+   "price_max": 2500.0,
+   "parent_category_id": "tech",
+   "saturation_group_id": "tech-climate",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Berätta om din egen förbättrade sömn och färre torra slemhinnor",
+    "research": "Förklara ideala fuktnivåer för olika årstider och boendetyper",
+    "competence": "Visa hur man underhåller och rengör för optimal funktion",
+    "person": "Dela hur dina växter och hud mår sedan du började fukta"
+   }
+  },
+  {
+   "id": "tech-cid-6",
+   "name": "Powerbank med snabbladdning",
+   "emoji": "🔋",
+   "karnytta": "Akutladdning på resande fot för mobil och surfplatta",
+   "interest": [
+    0.0,
+    0.8,
+    0.9,
+    0.4,
+    0.4,
+    0.7,
+    0.3
+   ],
+   "value_potential": [
+    0.9,
+    0.4,
+    0.5,
+    0.5
+   ],
+   "friction_risk": [
+    0.3,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.55,
+   "price_min": 300.0,
+   "price_max": 1200.0,
+   "parent_category_id": "tech",
+   "saturation_group_id": "tech-power",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Berätta om gången du räddades av extra batteri på resan",
+    "research": "Förklara mAh-kapacitet och hur många laddningar den ger",
+    "competence": "Visa hur man optimerar laddcykler för längsta livslängd",
+    "person": "Dela vilka enheter du alltid har backup-ström till"
+   }
+  },
+  {
+   "id": "tech-cid-7",
+   "name": "Smart strömbrytare med timer",
+   "emoji": "⏲️",
+   "karnytta": "Automatisera lampor och apparater för energibesparing",
+   "interest": [
+    0.1,
+    0.7,
+    0.9,
+    0.4,
+    0.6,
+    0.5,
+    0.3
+   ],
+   "value_potential": [
+    0.2,
+    0.6,
+    0.7,
+    0.6
+   ],
+   "friction_risk": [
+    0.1,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.3,
+   "price_min": 150.0,
+   "price_max": 600.0,
+   "parent_category_id": "tech",
+   "saturation_group_id": "tech-automation",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa hur ditt hem vaknar automatiskt med ljus och kaffe",
+    "research": "Förklara energibesparingen med schemalagd elektronik",
+    "competence": "Demonstrera hur man sätter upp veckoscheman och undantag",
+    "person": "Berätta vilka apparater du automatiserat och varför"
+   }
+  },
+  {
+   "id": "tech-cid-8",
+   "name": "Dokumentkamera för digitalisering",
+   "emoji": "📸",
+   "karnytta": "Snabb fotografering av dokument och skisser utan scanner",
+   "interest": [
+    0.0,
+    0.7,
+    0.8,
+    0.5,
+    0.6,
+    0.4,
+    0.2
+   ],
+   "value_potential": [
+    0.5,
+    0.7,
+    0.7,
+    0.4
+   ],
+   "friction_risk": [
+    0.3,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.1,
+   "price_min": 500.0,
+   "price_max": 2000.0,
+   "parent_category_id": "tech",
+   "saturation_group_id": "tech-imaging",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa hur snabbt du digitaliserar recept eller anteckningar",
+    "research": "Förklara fördelarna mot mobil-scanning och plattscanning",
+    "competence": "Demonstrera optimal belysning och bildbehandling",
+    "person": "Dela vad du digitaliserat och hur du organiserar filerna"
+   }
+  },
+  {
+   "id": "tech-cid-9",
+   "name": "Ergonomisk vertikal datormus",
+   "emoji": "🖱️",
+   "karnytta": "Naturlig handställning för att undvika belastningsskador",
+   "interest": [
+    0.0,
+    0.7,
+    0.9,
+    0.6,
+    0.5,
+    0.3,
+    0.4
+   ],
+   "value_potential": [
+    0.2,
+    0.6,
+    0.6,
+    0.8
+   ],
+   "friction_risk": [
+    0.2,
+    0.5
+   ],
+   "ownership_saturation_prior": 0.18,
+   "price_min": 300.0,
+   "price_max": 1400.0,
+   "parent_category_id": "tech",
+   "saturation_group_id": "tech-input",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Berätta hur dina handled-besvär minskade efter bytet",
+    "research": "Förklara biomekaniken bakom vertikal handställning",
+    "competence": "Visa hur man anpassar DPI och knappfunktioner optimalt",
+    "person": "Dela din resa från smärta till smärtfri datoranvändning"
+   }
+  },
+  {
+   "id": "tech-cid-10",
+   "name": "Bluetooth-högtalare för utomhusbruk",
+   "emoji": "🔊",
+   "karnytta": "Bärbar musik för picknick, strand och trädgård",
+   "interest": [
+    0.1,
+    0.8,
+    0.7,
+    0.7,
+    0.4,
+    0.9,
+    0.5
+   ],
+   "value_potential": [
+    0.8,
+    0.3,
+    0.4,
+    0.8
+   ],
+   "friction_risk": [
+    0.3,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.5,
+   "price_min": 500.0,
+   "price_max": 2500.0,
+   "parent_category_id": "tech",
+   "saturation_group_id": "tech-audio",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Berätta om sommarkvällen när musiken förgyller stunden",
+    "research": "Förklara IP-klassningar och vad som krävs för strand och regn",
+    "competence": "Visa hur man parar flera högtalare för stereo-effekt",
+    "person": "Dela dina favoritplatser att ta med musik utomhus"
+   }
+  },
+  {
+   "id": "hobby-cid-1",
+   "name": "Mekaniskt tangentbord",
+   "emoji": "⌨️",
+   "karnytta": "Premiumverktyg för den som skriver eller spelar mycket, förvandlar varje tangenttryckning till en haptisk njutning",
+   "interest": [
+    0.1,
+    0.95,
+    0.3,
+    0.7,
+    0.9,
+    0.4,
+    0.6
+   ],
+   "value_potential": [
+    0.2,
+    0.75,
+    0.85,
+    0.7
+   ],
+   "friction_risk": [
+    0.3,
+    0.4
+   ],
+   "ownership_saturation_prior": 0.25,
+   "price_min": 800.0,
+   "price_max": 3500.0,
+   "parent_category_id": "hobby",
+   "saturation_group_id": "input-devices",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa skillnaden mellan Cherry MX-switchar genom att demonstrera olika tryckpunkter direkt",
+    "research": "Förklara varför tangentbordsbygge blev en egen subkultur med anpassningsbara keycaps och ljudprofiler",
+    "competence": "Berätta hur rätt switch-typ minskar trötthet vid långskrivande och förbättrar responstid",
+    "person": "Dela att du tänkte på deras specifika användning när du valde switch-typ"
+   }
+  },
+  {
+   "id": "hobby-cid-2",
+   "name": "Premiumspelkort (trading cards)",
+   "emoji": "🃏",
+   "karnytta": "Samlarobjekt som kombinerar strategispel med investeringspotential, öppnar dörr till dedikerad community",
+   "interest": [
+    0.05,
+    0.4,
+    0.15,
+    0.6,
+    0.85,
+    0.7,
+    0.75
+   ],
+   "value_potential": [
+    0.3,
+    0.6,
+    0.5,
+    0.85
+   ],
+   "friction_risk": [
+    0.1,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.15,
+   "price_min": 300.0,
+   "price_max": 2000.0,
+   "parent_category_id": "hobby",
+   "saturation_group_id": "collectibles",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa kortets raritet och spelmekanik genom att jämföra med vanliga kort direkt",
+    "research": "Förklara sekundärmarknaden och hur vissa kort ökat 500% i värde över fem år",
+    "competence": "Berätta hur detta kort passar perfekt in i deras favoritdeck-arketype",
+    "person": "Dela att du letade specifikt efter deras favoritkaraktär eller spelstil"
+   }
+  },
+  {
+   "id": "hobby-cid-3",
+   "name": "3D-penna med filament",
+   "emoji": "🖊️",
+   "karnytta": "Kreativt verktyg som låter dig skulptera i tre dimensioner, perfekt för prototyper och konstnärliga projekt",
+   "interest": [
+    0.1,
+    0.7,
+    0.6,
+    0.75,
+    0.65,
+    0.8,
+    0.4
+   ],
+   "value_potential": [
+    0.4,
+    0.55,
+    0.7,
+    0.6
+   ],
+   "friction_risk": [
+    0.2,
+    0.15
+   ],
+   "ownership_saturation_prior": 0.08,
+   "price_min": 400.0,
+   "price_max": 1200.0,
+   "parent_category_id": "hobby",
+   "saturation_group_id": "creative-tools",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Demonstrera direkt hur man bygger en enkel 3D-struktur i luften framför mottagaren",
+    "research": "Förklara skillnaden mellan PLA och ABS-filament och när man använder vilket",
+    "competence": "Visa tekniken för att bygga stabila strukturer genom att börja med basplatta",
+    "person": "Nämn att du såg deras kreativa sida och tänkte detta öppnar nya möjligheter"
+   }
+  },
+  {
+   "id": "hobby-cid-4",
+   "name": "Astronomisk laserpekare",
+   "emoji": "✨",
+   "karnytta": "Kraftfull pekare för stjärnobservation som gör det enkelt att visa konstellationer och himlaobjekt för andra",
+   "interest": [
+    0.0,
+    0.65,
+    0.5,
+    0.55,
+    0.8,
+    0.85,
+    0.3
+   ],
+   "value_potential": [
+    0.5,
+    0.8,
+    0.65,
+    0.7
+   ],
+   "friction_risk": [
+    0.1,
+    0.05
+   ],
+   "ownership_saturation_prior": 0.12,
+   "price_min": 500.0,
+   "price_max": 1800.0,
+   "parent_category_id": "hobby",
+   "saturation_group_id": "astronomy",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa hur strålen når ända upp till molnen och gör det enkelt att peka ut Karlavagnen",
+    "research": "Förklara varför gröna lasrar är synligast mot natthimlen och säkerhetsaspekterna",
+    "competence": "Berätta hur man använder den för att hitta Polstjärnan och navigera mellan konstellationer",
+    "person": "Nämn att du kommer ihåg deras fascination för rymden och vill dela den upplevelsen"
+   }
+  },
+  {
+   "id": "hobby-cid-5",
+   "name": "Modellbyggsats (avancerad)",
+   "emoji": "🛠️",
+   "karnytta": "Tidskrävande men meditativt projekt som resulterar i detaljrik displaymodell, tränar precision och tålamod",
+   "interest": [
+    0.05,
+    0.3,
+    0.75,
+    0.85,
+    0.75,
+    0.6,
+    0.5
+   ],
+   "value_potential": [
+    0.2,
+    0.5,
+    0.8,
+    0.75
+   ],
+   "friction_risk": [
+    0.6,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.18,
+   "price_min": 600.0,
+   "price_max": 2500.0,
+   "parent_category_id": "hobby",
+   "saturation_group_id": "scale-models",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa detaljnivån på de opåsatta delarna och förklara byggteknikerna som krävs",
+    "research": "Berätta om modellens historiska bakgrund och varför just denna version är eftertraktad",
+    "competence": "Ge tips om verktyg och tekniker som gör bygget enklare för just denna modell",
+    "person": "Förklara att du valde en modell som matchar deras specifika intresse inom temat"
+   }
+  },
+  {
+   "id": "hobby-cid-6",
+   "name": "Kalligrafiset (premium)",
+   "emoji": "🖋️",
+   "karnytta": "Komplett uppsättning för att lära sig traditionell pennkonst, förvandlar skrivande till visuell meditation",
+   "interest": [
+    0.1,
+    0.25,
+    0.4,
+    0.95,
+    0.5,
+    0.75,
+    0.65
+   ],
+   "value_potential": [
+    0.3,
+    0.65,
+    0.75,
+    0.8
+   ],
+   "friction_risk": [
+    0.4,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.1,
+   "price_min": 700.0,
+   "price_max": 2200.0,
+   "parent_category_id": "hobby",
+   "saturation_group_id": "writing-art",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Demonstrera skillnaden mellan olika pennspetsar genom att skriva samma bokstav med varje",
+    "research": "Förklara historien bakom olika kalligrafistilar och vilka kulturer som utvecklade dem",
+    "competence": "Visa grundläggande streck och hur man håller pennan för optimal bläckflöde",
+    "person": "Nämn att du såg deras uppskattning för hantverk och vackra detaljer"
+   }
+  },
+  {
+   "id": "hobby-cid-7",
+   "name": "Retro-spelkonsol (klon med klassiker)",
+   "emoji": "🎮",
+   "karnytta": "Nostalgisk spelupplevelse med hundratals förinstallerade klassiker, ingen krånglig emulering eller setup",
+   "interest": [
+    0.0,
+    0.85,
+    0.7,
+    0.5,
+    0.6,
+    0.8,
+    0.55
+   ],
+   "value_potential": [
+    0.5,
+    0.4,
+    0.3,
+    0.9
+   ],
+   "friction_risk": [
+    0.15,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.35,
+   "price_min": 500.0,
+   "price_max": 1500.0,
+   "parent_category_id": "hobby",
+   "saturation_group_id": "gaming-retro",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa hur enkelt det är att koppla in och börja spela inom 30 sekunder",
+    "research": "Berätta om de inkluderade spelarnas kulturella betydelse och hur de påverkade spelindustrin",
+    "competence": "Dela tips om dolda spel i biblioteket och genvägar de flesta missar",
+    "person": "Nämn ett specifikt spel ni pratade om som finns med i konsolen"
+   }
+  },
+  {
+   "id": "hobby-cid-8",
+   "name": "Elektronikbyggsats (Arduino/ESP32)",
+   "emoji": "🔌",
+   "karnytta": "Praktisk introduktion till IoT och programmering, leder till oändliga projekt från väderstation till robotar",
+   "interest": [
+    0.15,
+    0.9,
+    0.85,
+    0.3,
+    0.95,
+    0.5,
+    0.35
+   ],
+   "value_potential": [
+    0.3,
+    0.9,
+    0.95,
+    0.5
+   ],
+   "friction_risk": [
+    0.5,
+    0.3
+   ],
+   "ownership_saturation_prior": 0.2,
+   "price_min": 400.0,
+   "price_max": 1400.0,
+   "parent_category_id": "hobby",
+   "saturation_group_id": "electronics-diy",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa de inkluderade sensorerna och förklara tre konkreta projekt de kan bygga direkt",
+    "research": "Förklara ekosystemet kring Arduino och varför det blev standard för makers världen över",
+    "competence": "Dela resurser för att komma igång och vanliga fallgropar att undvika vid första projektet",
+    "person": "Nämn att du såg deras nyfikenhet på hur saker fungerar och vill öppna den dörren"
+   }
+  },
+  {
+   "id": "hobby-cid-9",
+   "name": "Premiumtärningsset (metall/sten)",
+   "emoji": "🎲",
+   "karnytta": "Lyxig uppgradering för rollspel som förvandlar varje kast till en taktil ritual, blir ofta samlarobjekt",
+   "interest": [
+    0.0,
+    0.35,
+    0.2,
+    0.9,
+    0.7,
+    0.75,
+    0.8
+   ],
+   "value_potential": [
+    0.2,
+    0.45,
+    0.4,
+    0.95
+   ],
+   "friction_risk": [
+    0.15,
+    0.05
+   ],
+   "ownership_saturation_prior": 0.22,
+   "price_min": 400.0,
+   "price_max": 1600.0,
+   "parent_category_id": "hobby",
+   "saturation_group_id": "tabletop-gaming",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Låt mottagaren känna vikten och rulla en tärning för att uppleva ljudet och känslan",
+    "research": "Förklara materialets ursprung och hantverket bakom att balansera tärningar perfekt",
+    "competence": "Berätta om tärningssuperstition i rollspelscommunityn och ritualen kring nya set",
+    "person": "Nämn att du valde färg och material som matchar deras karaktär eller spelstil"
+   }
+  },
+  {
+   "id": "hobby-cid-10",
+   "name": "Digitalt ritplatta (grafiktablett)",
+   "emoji": "🎨",
+   "karnytta": "Professionellt verktyg för digital konst som ersätter mus med naturlig pennkänsla, öppnar dörr till illustration",
+   "interest": [
+    0.05,
+    0.75,
+    0.5,
+    0.85,
+    0.65,
+    0.6,
+    0.5
+   ],
+   "value_potential": [
+    0.3,
+    0.7,
+    0.85,
+    0.7
+   ],
+   "friction_risk": [
+    0.3,
+    0.35
+   ],
+   "ownership_saturation_prior": 0.15,
+   "price_min": 800.0,
+   "price_max": 3000.0,
+   "parent_category_id": "hobby",
+   "saturation_group_id": "digital-art",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Demonstrera tryckkänsligheten genom att rita linjer från tunn till tjock med varierande tryck",
+    "research": "Förklara skillnaden mellan skärmlösa och skärmbaserade tabletter och deras användningsområden",
+    "competence": "Dela rekommenderade gratismjukvaror och grundläggande shortcuts som snabbar upp arbetsflödet",
+    "person": "Nämn att du såg deras kreativa uttryck och ville ge dem ett professionellt verktyg"
+   }
+  },
+  {
+   "id": "hem-cid-1",
+   "name": "Handvävd ullpläd",
+   "emoji": "🧶",
+   "karnytta": "Vacker textil som värmer både kropp och rum, tidlös kvalitet som åldras med värdighet",
+   "interest": [
+    0.2,
+    0.1,
+    0.3,
+    0.9,
+    0.3,
+    0.6,
+    0.8
+   ],
+   "value_potential": [
+    0.3,
+    0.7,
+    0.4,
+    0.9
+   ],
+   "friction_risk": [
+    0.4,
+    0.3
+   ],
+   "ownership_saturation_prior": 0.35,
+   "price_min": 800.0,
+   "price_max": 3500.0,
+   "parent_category_id": "hem",
+   "saturation_group_id": "textilier-vardagsrum",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Bär den inrullad till mottagaren och vik ut den varsamt tillsammans",
+    "research": "Berätta om ullens ursprung och vävarens hantverkstradition",
+    "competence": "Visa hur plädvikningens konst skapar både ordning och skulptur",
+    "person": "Förklara varför just denna färgton passar mottagarens hem perfekt"
+   }
+  },
+  {
+   "id": "hem-cid-2",
+   "name": "Smart luftfuktare med app",
+   "emoji": "💧",
+   "karnytta": "Reglerar inomhusklimatet automatiskt, förbättrar sömn och hälsa genom optimal luftfuktighet",
+   "interest": [
+    0.1,
+    0.8,
+    0.7,
+    0.4,
+    0.6,
+    0.3,
+    0.5
+   ],
+   "value_potential": [
+    0.2,
+    0.8,
+    0.7,
+    0.5
+   ],
+   "friction_risk": [
+    0.3,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.15,
+   "price_min": 600.0,
+   "price_max": 2200.0,
+   "parent_category_id": "hem",
+   "saturation_group_id": "klimatutrustning",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Installera appen tillsammans och kör första mätningen av luftfuktigheten",
+    "research": "Visa statistiken över hur torr luft påverkar sömn och välbefinnande",
+    "competence": "Demonstrera de olika driftlägena och när varje passar bäst",
+    "person": "Ställ in preferenserna baserat på mottagarens sovrumsvanor"
+   }
+  },
+  {
+   "id": "hem-cid-3",
+   "name": "Keramisk vas från nordisk designstudio",
+   "emoji": "🏺",
+   "karnytta": "Skulptural form som lyfter blomsterarrangemang och fungerar som konst även tom",
+   "interest": [
+    0.1,
+    0.05,
+    0.2,
+    0.95,
+    0.4,
+    0.7,
+    0.7
+   ],
+   "value_potential": [
+    0.4,
+    0.6,
+    0.3,
+    0.95
+   ],
+   "friction_risk": [
+    0.5,
+    0.4
+   ],
+   "ownership_saturation_prior": 0.25,
+   "price_min": 450.0,
+   "price_max": 1800.0,
+   "parent_category_id": "hem",
+   "saturation_group_id": "dekorativa-objekt",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Packa upp vasen tillsammans och hitta den perfekta platsen i rummet",
+    "research": "Berätta om keramikerns filosofi och hur formen skapades",
+    "competence": "Visa hur olika blomsterarrangemang förändrar vasens uttryck",
+    "person": "Förklara varför vasens proportioner passar just mottagarens interiör"
+   }
+  },
+  {
+   "id": "hem-cid-4",
+   "name": "Professionell stegetrappa med räcke",
+   "emoji": "🪜",
+   "karnytta": "Säker tillgång till höga utrymmen, stabil konstruktion som också fungerar som hyllmöbel",
+   "interest": [
+    0.05,
+    0.2,
+    0.95,
+    0.3,
+    0.2,
+    0.1,
+    0.2
+   ],
+   "value_potential": [
+    0.3,
+    0.4,
+    0.9,
+    0.4
+   ],
+   "friction_risk": [
+    0.8,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.55,
+   "price_min": 900.0,
+   "price_max": 2800.0,
+   "parent_category_id": "hem",
+   "saturation_group_id": "forvaring-tillgang",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Montera stegen tillsammans och testa stabiliteten på plats",
+    "research": "Visa säkerhetsstandarden och viktkapaciteten den är certifierad för",
+    "competence": "Demonstrera rätt ställteknik och hur man använder räcket säkert",
+    "person": "Identifiera de högsta utrymmena mottagaren nu kan nå själv"
+   }
+  },
+  {
+   "id": "hem-cid-5",
+   "name": "Doftljus i handgjord glasbehållare",
+   "emoji": "🕯️",
+   "karnytta": "Skapar omedelbar atmosfär genom doft och ljus, glasbehållaren återanvändbar",
+   "interest": [
+    0.15,
+    0.05,
+    0.2,
+    0.75,
+    0.2,
+    0.85,
+    0.9
+   ],
+   "value_potential": [
+    0.5,
+    0.3,
+    0.2,
+    0.8
+   ],
+   "friction_risk": [
+    0.1,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.65,
+   "price_min": 250.0,
+   "price_max": 850.0,
+   "parent_category_id": "hem",
+   "saturation_group_id": "doft-atmosfar",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Tänd ljuset tillsammans första gången och upplev doften",
+    "research": "Berätta om doftkompositionens noter och hur de utvecklas över tid",
+    "competence": "Visa hur man trimmar veken för optimal brinntid och doftspridning",
+    "person": "Förklara varför just denna doft matchar mottagarens smakpreferenser"
+   }
+  },
+  {
+   "id": "hem-cid-6",
+   "name": "Modulärt väggmonterat hylla-system",
+   "emoji": "📚",
+   "karnytta": "Flexibel förvaring som växer med behoven, estetisk arkitektur för vardagsföremål",
+   "interest": [
+    0.1,
+    0.4,
+    0.8,
+    0.7,
+    0.5,
+    0.3,
+    0.4
+   ],
+   "value_potential": [
+    0.2,
+    0.6,
+    0.8,
+    0.7
+   ],
+   "friction_risk": [
+    0.6,
+    0.5
+   ],
+   "ownership_saturation_prior": 0.45,
+   "price_min": 1200.0,
+   "price_max": 5500.0,
+   "parent_category_id": "hem",
+   "saturation_group_id": "forvaring-tillgang",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Planera layouten tillsammans och börja montera första modulen",
+    "research": "Visa hur systemet kan expanderas och omkonfigureras över tid",
+    "competence": "Demonstrera monteringsteknik och hur man hittar rätt väggfäste",
+    "person": "Skissa en konfiguration perfekt för mottagarens samling och utrymme"
+   }
+  },
+  {
+   "id": "hem-cid-7",
+   "name": "Akustisk väggpanel i naturmaterial",
+   "emoji": "🎵",
+   "karnytta": "Dämpar eko och förbättrar ljudmiljön, samtidigt skulpturalt väggkonst",
+   "interest": [
+    0.05,
+    0.6,
+    0.5,
+    0.8,
+    0.7,
+    0.4,
+    0.6
+   ],
+   "value_potential": [
+    0.3,
+    0.8,
+    0.6,
+    0.7
+   ],
+   "friction_risk": [
+    0.4,
+    0.3
+   ],
+   "ownership_saturation_prior": 0.08,
+   "price_min": 800.0,
+   "price_max": 3200.0,
+   "parent_category_id": "hem",
+   "saturation_group_id": "akustik-ljudmiljo",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Montera panelen och gör ett före-efter-test av rumsklangen",
+    "research": "Förklara hur materialets struktur absorberar specifika frekvenser",
+    "competence": "Visa optimal placering för maximal akustisk effekt i rummet",
+    "person": "Identifiera de ljudproblem mottagaren upplever och hur panelen löser dem"
+   }
+  },
+  {
+   "id": "hem-cid-8",
+   "name": "Handknuten matta i naturfiber",
+   "emoji": "🧵",
+   "karnytta": "Definierar rumszon och tillför taktil värme, hållbar kvalitet som patineras vackert",
+   "interest": [
+    0.1,
+    0.05,
+    0.3,
+    0.9,
+    0.4,
+    0.5,
+    0.75
+   ],
+   "value_potential": [
+    0.4,
+    0.7,
+    0.3,
+    0.85
+   ],
+   "friction_risk": [
+    0.7,
+    0.6
+   ],
+   "ownership_saturation_prior": 0.5,
+   "price_min": 2500.0,
+   "price_max": 12000.0,
+   "parent_category_id": "hem",
+   "saturation_group_id": "textilier-golv",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Rulla ut mattan tillsammans och justera möblerna för perfekt placering",
+    "research": "Berätta om knyttekniken och kulturarvet bakom mönstret",
+    "competence": "Visa underhållsrutiner som bevarar mattans skönhet i decennier",
+    "person": "Förklara hur mattans färgpalett förstärker mottagarens befintliga inredning"
+   }
+  },
+  {
+   "id": "hem-cid-9",
+   "name": "Designad bordslampa med dimfunktion",
+   "emoji": "💡",
+   "karnytta": "Skapar stämningsfullt ljus med exakt kontroll, skulptural form även när släckt",
+   "interest": [
+    0.05,
+    0.5,
+    0.6,
+    0.85,
+    0.4,
+    0.6,
+    0.6
+   ],
+   "value_potential": [
+    0.3,
+    0.6,
+    0.5,
+    0.8
+   ],
+   "friction_risk": [
+    0.2,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.4,
+   "price_min": 900.0,
+   "price_max": 4500.0,
+   "parent_category_id": "hem",
+   "saturation_group_id": "belysning-atmosfar",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Placera lampan och testa dimfunktionen genom olika ljusscenarier",
+    "research": "Förklara ljuskällans spektrum och hur det påverkar välbefinnandet",
+    "competence": "Visa hur man skapar perfekt läsljus kontra stämningsbelysning",
+    "person": "Hitta den exakta ljusnivån som passar mottagarens kvällsrutiner"
+   }
+  },
+  {
+   "id": "hem-cid-10",
+   "name": "Växtställning i pulverlackerad metall",
+   "emoji": "🪴",
+   "karnytta": "Organiserar växtsamlingen vertikalt, skapar grönt fokus som rumsavdelare",
+   "interest": [
+    0.1,
+    0.3,
+    0.7,
+    0.75,
+    0.3,
+    0.4,
+    0.5
+   ],
+   "value_potential": [
+    0.2,
+    0.5,
+    0.7,
+    0.75
+   ],
+   "friction_risk": [
+    0.5,
+    0.3
+   ],
+   "ownership_saturation_prior": 0.2,
+   "price_min": 600.0,
+   "price_max": 2400.0,
+   "parent_category_id": "hem",
+   "saturation_group_id": "vaxter-tillbehor",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Montera ställningen och arrangera växterna tillsammans i höjdled",
+    "research": "Visa hur olika våningsplan får olika ljusförhållanden för olika växter",
+    "competence": "Demonstrera vikttolerans och hur man balanserar tyngre krukor säkert",
+    "person": "Skapa en komposition som passar mottagarens växtsamlings storlek och stil"
+   }
+  },
+  {
+   "id": "verktyg-cid-1",
+   "name": "Batteridriven skruvdragare",
+   "emoji": "🔧",
+   "karnytta": "Gör hemmafix snabbare och enklare. Borra, skruva, montera möbler utan trötthet.",
+   "interest": [
+    0.1,
+    0.7,
+    0.9,
+    0.3,
+    0.5,
+    0.4,
+    0.3
+   ],
+   "value_potential": [
+    0.3,
+    0.4,
+    0.7,
+    0.6
+   ],
+   "friction_risk": [
+    0.4,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.65,
+   "price_min": 500.0,
+   "price_max": 2500.0,
+   "parent_category_id": "verktyg",
+   "saturation_group_id": "verktyg-basics",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Packa med laddare och favoritbits så hen kan testa direkt hemma.",
+    "research": "Visa upp vridmoment-inställningen och förklara varför det skyddar skruvar.",
+    "competence": "Demonstrera hur man byter bits och justerar varvtal för olika material.",
+    "person": "Berätta om det projekt du själv löste tack vare rätt verktyg."
+   }
+  },
+  {
+   "id": "verktyg-cid-2",
+   "name": "Multimeter digital",
+   "emoji": "⚡",
+   "karnytta": "Mät spänning, ström och resistans säkert. Felsök elektronik och elinstallationer.",
+   "interest": [
+    0.05,
+    0.85,
+    0.7,
+    0.2,
+    0.8,
+    0.3,
+    0.2
+   ],
+   "value_potential": [
+    0.2,
+    0.7,
+    0.8,
+    0.5
+   ],
+   "friction_risk": [
+    0.1,
+    0.4
+   ],
+   "ownership_saturation_prior": 0.25,
+   "price_min": 300.0,
+   "price_max": 1200.0,
+   "parent_category_id": "verktyg",
+   "saturation_group_id": "verktyg-el",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Lägg med batterier och en snabbguide för vanliga mätningar.",
+    "research": "Förklara skillnaden mellan AC och DC och när man använder varje läge.",
+    "competence": "Visa hur man testar ett batteri och kontrollerar säkringar säkert.",
+    "person": "Dela historien om när du hittade ett elfel tack vare mätaren."
+   }
+  },
+  {
+   "id": "verktyg-cid-3",
+   "name": "Stege aluminium 3-stegs",
+   "emoji": "🪜",
+   "karnytta": "Nå höga ytor säkert. Byt lampor, måla tak, rensa rännor utan risk.",
+   "interest": [
+    0.05,
+    0.1,
+    0.95,
+    0.2,
+    0.2,
+    0.2,
+    0.1
+   ],
+   "value_potential": [
+    0.7,
+    0.2,
+    0.5,
+    0.4
+   ],
+   "friction_risk": [
+    0.9,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.55,
+   "price_min": 800.0,
+   "price_max": 3000.0,
+   "parent_category_id": "verktyg",
+   "saturation_group_id": "verktyg-basics",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Hjälp till att bära och visa var den förvaras säkrast hemma.",
+    "research": "Förklara viktgränsen och hur man ställer upp stegen stabilt.",
+    "competence": "Demonstrera tre-punktsregeln för säker klättring och arbete.",
+    "person": "Berätta om det projekt där rätt höjd gjorde hela skillnaden."
+   }
+  },
+  {
+   "id": "verktyg-cid-4",
+   "name": "Japansk ryggbågssåg",
+   "emoji": "🪚",
+   "karnytta": "Såga trä exakt och rent. Perfekt för finsnickeri, lister och exakta skärningar.",
+   "interest": [
+    0.15,
+    0.3,
+    0.7,
+    0.7,
+    0.6,
+    0.5,
+    0.4
+   ],
+   "value_potential": [
+    0.2,
+    0.5,
+    0.7,
+    0.7
+   ],
+   "friction_risk": [
+    0.2,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.15,
+   "price_min": 400.0,
+   "price_max": 1500.0,
+   "parent_category_id": "verktyg",
+   "saturation_group_id": "verktyg-trä",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Skydda bladet med kartonghölje och visa hur man håller den säkert.",
+    "research": "Förklara dragtekniken och varför japanska sågar ger renare snitt.",
+    "competence": "Visa hur man markerar skärlinje och sågtekniken för olika vinklar.",
+    "person": "Dela din upplevelse av första gången du sågade med japansk precision."
+   }
+  },
+  {
+   "id": "verktyg-cid-5",
+   "name": "Fuktmätare för byggmaterial",
+   "emoji": "💧",
+   "karnytta": "Upptäck fuktskador tidigt. Kontrollera väggar, golv och källare innan problem uppstår.",
+   "interest": [
+    0.05,
+    0.6,
+    0.85,
+    0.2,
+    0.7,
+    0.3,
+    0.3
+   ],
+   "value_potential": [
+    0.2,
+    0.8,
+    0.6,
+    0.5
+   ],
+   "friction_risk": [
+    0.1,
+    0.3
+   ],
+   "ownership_saturation_prior": 0.12,
+   "price_min": 350.0,
+   "price_max": 2000.0,
+   "parent_category_id": "verktyg",
+   "saturation_group_id": "verktyg-diagnostik",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Inkludera batterier och en tabell över normalvärden för olika material.",
+    "research": "Förklara skillnaden mellan ytfukt och djupfukt i byggmaterial.",
+    "competence": "Visa var man ska mäta i badrummet och källaren för bäst diagnos.",
+    "person": "Berätta om fuktskadan du upptäckte i tid tack vare mätaren."
+   }
+  },
+  {
+   "id": "verktyg-cid-6",
+   "name": "Verktygsbälte i läder",
+   "emoji": "🔨",
+   "karnytta": "Ha alla verktyg nära kroppen. Arbeta effektivt utan att springa efter saker.",
+   "interest": [
+    0.05,
+    0.2,
+    0.8,
+    0.6,
+    0.3,
+    0.4,
+    0.5
+   ],
+   "value_potential": [
+    0.3,
+    0.3,
+    0.6,
+    0.7
+   ],
+   "friction_risk": [
+    0.2,
+    0.4
+   ],
+   "ownership_saturation_prior": 0.35,
+   "price_min": 600.0,
+   "price_max": 2500.0,
+   "parent_category_id": "verktyg",
+   "saturation_group_id": "verktyg-förvaring",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Justera bältet så det sitter bekvämt och visa hur fickorna används.",
+    "research": "Förklara varför läder håller längre och formas efter användarens verktyg.",
+    "competence": "Visa hur man organiserar verktyg efter arbetsflöde för maximal effektivitet.",
+    "person": "Dela känslan av att arbeta smidigt med allt inom räckhåll."
+   }
+  },
+  {
+   "id": "verktyg-cid-7",
+   "name": "Lasernivå korslinjer",
+   "emoji": "📐",
+   "karnytta": "Häng tavlor och hyllor perfekt rakt. Projicera exakta linjer över hela rummet.",
+   "interest": [
+    0.05,
+    0.75,
+    0.8,
+    0.7,
+    0.6,
+    0.4,
+    0.4
+   ],
+   "value_potential": [
+    0.3,
+    0.6,
+    0.7,
+    0.6
+   ],
+   "friction_risk": [
+    0.2,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.28,
+   "price_min": 500.0,
+   "price_max": 3500.0,
+   "parent_category_id": "verktyg",
+   "saturation_group_id": "verktyg-mätning",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Inkludera stativ och visa hur man kalibrerar nivån på olika höjder.",
+    "research": "Förklara självnivellering och när man använder horisontell kontra vertikal linje.",
+    "competence": "Demonstrera hur man projicerar linje längs vägg för hyllmontering.",
+    "person": "Berätta om känslan när alla tavlor hängde perfekt för första gången."
+   }
+  },
+  {
+   "id": "verktyg-cid-8",
+   "name": "Tång- och skruvmejselsats professionell",
+   "emoji": "🛠️",
+   "karnytta": "Komplett grundutrusning för alla fixjobb. Kvalitet som håller hela livet.",
+   "interest": [
+    0.1,
+    0.4,
+    0.9,
+    0.4,
+    0.4,
+    0.3,
+    0.6
+   ],
+   "value_potential": [
+    0.4,
+    0.4,
+    0.7,
+    0.7
+   ],
+   "friction_risk": [
+    0.3,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.72,
+   "price_min": 800.0,
+   "price_max": 4000.0,
+   "parent_category_id": "verktyg",
+   "saturation_group_id": "verktyg-basics",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa hur verktygen sitter i fodralet och hur man bär det säkert.",
+    "research": "Förklara skillnaden mellan billiga och professionella verktyg i hållbarhet.",
+    "competence": "Demonstrera rätt verktyg för rätt skruv och tångens olika funktioner.",
+    "person": "Dela historien om verktyget som ärvts eller används i generationer."
+   }
+  },
+  {
+   "id": "upplevelse-cid-1",
+   "name": "Vinprovning hemma",
+   "emoji": "🍷",
+   "karnytta": "Gemensam smakupplevelse där man lär sig om vin samtidigt som man umgås och njuter",
+   "interest": [
+    0.8,
+    0.2,
+    0.1,
+    0.6,
+    0.4,
+    0.9,
+    0.8
+   ],
+   "value_potential": [
+    0.1,
+    0.6,
+    0.7,
+    0.9
+   ],
+   "friction_risk": [
+    0.2,
+    0.3
+   ],
+   "ownership_saturation_prior": 0.15,
+   "price_min": 800.0,
+   "price_max": 2500.0,
+   "parent_category_id": "upplevelse",
+   "saturation_group_id": "upplevelse-smak",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Boka in ett datum för vinprovningen och beställ vinen i förväg till mottagaren",
+    "research": "Förklara varför just dessa viner valdes och vad som gör dem intressanta",
+    "competence": "Dela med dig av grundläggande vintips och hur man bedömer vin professionellt",
+    "person": "Berätta om ett minne kopplat till vin eller varför ni ska njuta av detta tillsammans"
+   }
+  },
+  {
+   "id": "upplevelse-cid-2",
+   "name": "Escape room-upplevelse",
+   "emoji": "🔐",
+   "karnytta": "Teambuilding och problemlösning i spännande tidspress som stärker samarbete",
+   "interest": [
+    0.1,
+    0.5,
+    0.6,
+    0.4,
+    0.7,
+    0.95,
+    0.3
+   ],
+   "value_potential": [
+    0.8,
+    0.4,
+    0.5,
+    0.85
+   ],
+   "friction_risk": [
+    0.7,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.25,
+   "price_min": 600.0,
+   "price_max": 1800.0,
+   "parent_category_id": "upplevelse",
+   "saturation_group_id": "upplevelse-aktivitet",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Boka tid och plats direkt och skicka bekräftelsen till mottagaren",
+    "research": "Förklara vilket tema som passar er bäst och varför det blir roligt",
+    "competence": "Ge tips om hur man tänker strategiskt i escape rooms för bästa resultat",
+    "person": "Berätta varför ni kommer bli ett bra team i detta äventyr"
+   }
+  },
+  {
+   "id": "upplevelse-cid-3",
+   "name": "Keramik- eller krukmakarkurs",
+   "emoji": "🏺",
+   "karnytta": "Kreativ hantverk där man skapar något konkret samtidigt som man kopplar av",
+   "interest": [
+    0.3,
+    0.2,
+    0.7,
+    0.9,
+    0.3,
+    0.8,
+    0.4
+   ],
+   "value_potential": [
+    0.6,
+    0.5,
+    0.8,
+    0.7
+   ],
+   "friction_risk": [
+    0.6,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.12,
+   "price_min": 700.0,
+   "price_max": 2000.0,
+   "parent_category_id": "upplevelse",
+   "saturation_group_id": "upplevelse-kreativ",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Boka in kursens datum och se till att mottagaren får all praktisk information",
+    "research": "Berätta om krukmakeriets historia och vad man kan skapa på kursen",
+    "competence": "Dela grundläggande tekniker för att forma lera och vad som gör det roligt",
+    "person": "Förklara varför just ni kommer uppskatta att skapa något med händerna tillsammans"
+   }
+  },
+  {
+   "id": "upplevelse-cid-4",
+   "name": "Konsertbiljetter",
+   "emoji": "🎵",
+   "karnytta": "Levande musikupplevelse som skapar starka gemensamma minnen",
+   "interest": [
+    0.05,
+    0.3,
+    0.2,
+    0.7,
+    0.2,
+    1.0,
+    0.5
+   ],
+   "value_potential": [
+    0.7,
+    0.6,
+    0.2,
+    0.95
+   ],
+   "friction_risk": [
+    0.8,
+    0.4
+   ],
+   "ownership_saturation_prior": 0.35,
+   "price_min": 400.0,
+   "price_max": 3500.0,
+   "parent_category_id": "upplevelse",
+   "saturation_group_id": "upplevelse-kultur",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Planera resan till konserten och boka eventuellt middag innan",
+    "research": "Dela med dig av artistens historia och varför konserten blir speciell",
+    "competence": "Berätta om musikgenren och vad som gör denna artist unik",
+    "person": "Förklara varför just denna musik betyder något för er relation"
+   }
+  },
+  {
+   "id": "upplevelse-cid-5",
+   "name": "Spa-dag eller massage",
+   "emoji": "💆",
+   "karnytta": "Avkoppling och återhämtning för kropp och sinne i lugn miljö",
+   "interest": [
+    0.1,
+    0.1,
+    0.3,
+    0.6,
+    0.1,
+    0.85,
+    0.9
+   ],
+   "value_potential": [
+    0.5,
+    0.3,
+    0.4,
+    0.9
+   ],
+   "friction_risk": [
+    0.6,
+    0.3
+   ],
+   "ownership_saturation_prior": 0.3,
+   "price_min": 800.0,
+   "price_max": 4000.0,
+   "parent_category_id": "upplevelse",
+   "saturation_group_id": "upplevelse-wellness",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Boka tid på ett spa som passar er och bekräfta alla detaljer",
+    "research": "Förklara vilka behandlingar som ingår och vad de ger för effekt",
+    "competence": "Ge tips om hur man maximerar avkopplingen före och efter spa-besöket",
+    "person": "Berätta varför ni förtjänar denna stund av återhämtning tillsammans"
+   }
+  },
+  {
+   "id": "upplevelse-cid-6",
+   "name": "Matlagningskurs",
+   "emoji": "👨‍🍳",
+   "karnytta": "Lär er nya tekniker och recept medan ni lagar och äter tillsammans",
+   "interest": [
+    0.95,
+    0.3,
+    0.6,
+    0.5,
+    0.5,
+    0.8,
+    0.7
+   ],
+   "value_potential": [
+    0.4,
+    0.7,
+    0.9,
+    0.75
+   ],
+   "friction_risk": [
+    0.5,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.2,
+   "price_min": 900.0,
+   "price_max": 2800.0,
+   "parent_category_id": "upplevelse",
+   "saturation_group_id": "upplevelse-mat",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Boka kurs på en bra matskola och bekräfta datum direkt",
+    "research": "Berätta om köket eller köket ni ska lära er och dess historia",
+    "competence": "Förklara vilka tekniker ni kommer lära er och hur de förbättrar matlagningen",
+    "person": "Dela varför just denna kurs passar era matintressen och framtida middagar"
+   }
+  },
+  {
+   "id": "upplevelse-cid-7",
+   "name": "Paintball eller lasergame",
+   "emoji": "🎯",
+   "karnytta": "Actionfylld tävling som ger adrenalinkick och skratt i grupp",
+   "interest": [
+    0.05,
+    0.4,
+    0.5,
+    0.2,
+    0.4,
+    0.9,
+    0.2
+   ],
+   "value_potential": [
+    0.7,
+    0.3,
+    0.4,
+    0.85
+   ],
+   "friction_risk": [
+    0.7,
+    0.3
+   ],
+   "ownership_saturation_prior": 0.28,
+   "price_min": 400.0,
+   "price_max": 1200.0,
+   "parent_category_id": "upplevelse",
+   "saturation_group_id": "upplevelse-aktivitet",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Boka anläggningen och samordna med alla deltagare om tid och plats",
+    "research": "Förklara reglerna och vad som gör denna aktivitet rolig för gruppen",
+    "competence": "Ge taktiska tips om hur man spelar smart och vinner matcher",
+    "person": "Berätta varför just ni kommer ha kul med denna typ av tävling"
+   }
+  },
+  {
+   "id": "upplevelse-cid-8",
+   "name": "Guidad naturvandring",
+   "emoji": "🥾",
+   "karnytta": "Upptäck naturen med expert som berättar om flora, fauna och landskap",
+   "interest": [
+    0.2,
+    0.3,
+    0.6,
+    0.7,
+    0.6,
+    0.75,
+    0.3
+   ],
+   "value_potential": [
+    0.6,
+    0.8,
+    0.7,
+    0.7
+   ],
+   "friction_risk": [
+    0.5,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.1,
+   "price_min": 500.0,
+   "price_max": 1800.0,
+   "parent_category_id": "upplevelse",
+   "saturation_group_id": "upplevelse-natur",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Boka guiden och planera transport till startpunkten för vandringen",
+    "research": "Berätta om området ni ska utforska och vad som gör det unikt",
+    "competence": "Dela kunskap om vad guiden kommer lära er om naturen och ekosystemet",
+    "person": "Förklara varför just denna vandring passar era intressen och kondition"
+   }
+  },
+  {
+   "id": "upplevelse-cid-9",
+   "name": "Brädspelskvällar med nya spel",
+   "emoji": "🎲",
+   "karnytta": "Regelbunden social aktivitet med strategi och skratt kring bordet",
+   "interest": [
+    0.3,
+    0.5,
+    0.4,
+    0.4,
+    0.8,
+    0.8,
+    0.4
+   ],
+   "value_potential": [
+    0.2,
+    0.6,
+    0.6,
+    0.85
+   ],
+   "friction_risk": [
+    0.3,
+    0.3
+   ],
+   "ownership_saturation_prior": 0.4,
+   "price_min": 300.0,
+   "price_max": 1500.0,
+   "parent_category_id": "upplevelse",
+   "saturation_group_id": "upplevelse-spel",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Planera första spelkvällen och bjud in deltagarna med datum och plats",
+    "research": "Förklara vilka spel som ingår och varför de passar er grupp perfekt",
+    "competence": "Lär er reglerna i förväg så ni kan guida alla smidigt",
+    "person": "Berätta varför ni kommer uppskatta denna återkommande tradition tillsammans"
+   }
+  },
+  {
+   "id": "upplevelse-cid-10",
+   "name": "Fotografikurs eller fotovandring",
+   "emoji": "📸",
+   "karnytta": "Lär er fotografera bättre medan ni utforskar vackra platser",
+   "interest": [
+    0.1,
+    0.7,
+    0.5,
+    0.85,
+    0.7,
+    0.8,
+    0.4
+   ],
+   "value_potential": [
+    0.5,
+    0.8,
+    0.85,
+    0.7
+   ],
+   "friction_risk": [
+    0.4,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.18,
+   "price_min": 700.0,
+   "price_max": 2200.0,
+   "parent_category_id": "upplevelse",
+   "saturation_group_id": "upplevelse-kreativ",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Boka kursen och se till att ni har rätt utrustning till dagen",
+    "research": "Förklara vilka fotografitekniker ni kommer lära er och varför de är viktiga",
+    "competence": "Dela grundläggande tips om komposition och ljus redan innan kursen",
+    "person": "Berätta varför ni kommer uppskatta att fånga minnen bättre tillsammans"
+   }
+  },
+  {
+   "id": "lyx-cid-1",
+   "name": "Premiumkaffe i helböna",
+   "emoji": "☕",
+   "karnytta": "Daglig njutning av högkvalitativt kaffe som lyfter morgonrutinen och bjuder på smakupplevelse.",
+   "interest": [
+    0.3,
+    0.1,
+    0.2,
+    0.6,
+    0.3,
+    0.8,
+    0.9
+   ],
+   "value_potential": [
+    0.2,
+    0.4,
+    0.3,
+    0.9
+   ],
+   "friction_risk": [
+    0.1,
+    0.0
+   ],
+   "ownership_saturation_prior": 0.15,
+   "price_min": 120.0,
+   "price_max": 350.0,
+   "parent_category_id": "lyx",
+   "saturation_group_id": "lyx-beverages",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Berätta om bönornas ursprung och rostningsprocess när du överlämnar paketet.",
+    "research": "Förklara smakprofilen och varför just detta brygg passar mottagarens preferenser.",
+    "competence": "Visa hur man maler och brygger optimalt för att få ut maximal smak.",
+    "person": "Dela med dig av din egen morgonrutin och varför detta kaffe berikar den."
+   }
+  },
+  {
+   "id": "lyx-cid-2",
+   "name": "Lyxigt badskum eller badolja",
+   "emoji": "🛁",
+   "karnytta": "Förvandlar badet till en avkopplande spa-upplevelse med doft och hudvård.",
+   "interest": [
+    0.1,
+    0.0,
+    0.3,
+    0.8,
+    0.1,
+    0.9,
+    0.95
+   ],
+   "value_potential": [
+    0.1,
+    0.3,
+    0.2,
+    0.95
+   ],
+   "friction_risk": [
+    0.05,
+    0.0
+   ],
+   "ownership_saturation_prior": 0.25,
+   "price_min": 180.0,
+   "price_max": 550.0,
+   "parent_category_id": "lyx",
+   "saturation_group_id": "lyx-selfcare",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Beskriv doften och hur den skapar atmosfär när du överlämnar flaskan.",
+    "research": "Förklara vilka naturliga ingredienser som vårdar huden och varför de valts.",
+    "competence": "Ge tips på hur man skapar den perfekta badupplevelsen med rätt temperatur och mängd.",
+    "person": "Dela din egen avkopplingsrutin och hur detta passar in i självomsorgen."
+   }
+  },
+  {
+   "id": "lyx-cid-3",
+   "name": "Hantverksgjord choklad eller pralin",
+   "emoji": "🍫",
+   "karnytta": "Exklusiv smaklyx som bjuder på komplex smakupplevelse och njutning.",
+   "interest": [
+    0.5,
+    0.0,
+    0.1,
+    0.9,
+    0.4,
+    0.85,
+    0.9
+   ],
+   "value_potential": [
+    0.3,
+    0.5,
+    0.4,
+    0.9
+   ],
+   "friction_risk": [
+    0.0,
+    0.0
+   ],
+   "ownership_saturation_prior": 0.1,
+   "price_min": 150.0,
+   "price_max": 650.0,
+   "parent_category_id": "lyx",
+   "saturation_group_id": "lyx-food",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Berätta om chokladmästarens hantverk och kakaobörnornas resa när du överlämnar asken.",
+    "research": "Förklara smakkombinationerna och varför just dessa fyllningar harmoniserar perfekt.",
+    "competence": "Visa hur man smakar metodiskt för att uppleva alla lager och nyanser.",
+    "person": "Dela ditt eget förhållande till god choklad och vilka favoriter du upptäckt."
+   }
+  },
+  {
+   "id": "lyx-cid-4",
+   "name": "Aromaterapiolja eller doftsticks",
+   "emoji": "🕯️",
+   "karnytta": "Skapar välgörande atmosfär och påverkar sinnesstämning genom naturliga dofter.",
+   "interest": [
+    0.0,
+    0.1,
+    0.4,
+    0.85,
+    0.2,
+    0.75,
+    0.8
+   ],
+   "value_potential": [
+    0.2,
+    0.4,
+    0.3,
+    0.85
+   ],
+   "friction_risk": [
+    0.05,
+    0.0
+   ],
+   "ownership_saturation_prior": 0.35,
+   "price_min": 200.0,
+   "price_max": 480.0,
+   "parent_category_id": "lyx",
+   "saturation_group_id": "lyx-atmosphere",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Beskriv doftens karaktär och vilka känslor den väcker när du överlämnar den.",
+    "research": "Förklara de essentiella oljornas ursprung och deras påverkan på välmående.",
+    "competence": "Visa hur man doserar och placerar för optimal doftspridning i hemmet.",
+    "person": "Dela hur du själv använder dofter för att skapa rätt stämning i olika situationer."
+   }
+  },
+  {
+   "id": "lyx-cid-5",
+   "name": "Ekologiskt ansiktsserum",
+   "emoji": "✨",
+   "karnytta": "Högkoncentrerad hudvård som ger synliga resultat och lyxig känsla.",
+   "interest": [
+    0.0,
+    0.2,
+    0.5,
+    0.75,
+    0.4,
+    0.6,
+    0.85
+   ],
+   "value_potential": [
+    0.15,
+    0.6,
+    0.5,
+    0.8
+   ],
+   "friction_risk": [
+    0.0,
+    0.15
+   ],
+   "ownership_saturation_prior": 0.3,
+   "price_min": 350.0,
+   "price_max": 950.0,
+   "parent_category_id": "lyx",
+   "saturation_group_id": "lyx-skincare",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Berätta om de aktiva ingredienserna och deras effekt när du överlämnar flaskan.",
+    "research": "Förklara varför just denna formulering passar mottagarens hudtyp och behov.",
+    "competence": "Visa rätt appliceringsteknik och i vilken ordning det används i hudvårdsrutinen.",
+    "person": "Dela dina egna erfarenheter av produkten och vilka förändringar du märkt."
+   }
+  },
+  {
+   "id": "lyx-cid-6",
+   "name": "Premiumte i lösblad",
+   "emoji": "🍵",
+   "karnytta": "Ädel teupplevelse med komplexitet och ritualistisk njutning.",
+   "interest": [
+    0.2,
+    0.1,
+    0.3,
+    0.7,
+    0.5,
+    0.85,
+    0.85
+   ],
+   "value_potential": [
+    0.25,
+    0.5,
+    0.4,
+    0.85
+   ],
+   "friction_risk": [
+    0.05,
+    0.0
+   ],
+   "ownership_saturation_prior": 0.2,
+   "price_min": 140.0,
+   "price_max": 420.0,
+   "parent_category_id": "lyx",
+   "saturation_group_id": "lyx-beverages",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Berätta om tebladornas ursprung och plockningsmetod när du överlämnar burken.",
+    "research": "Förklara smakprofilen och vilken tid på dygnet detta te passar bäst.",
+    "competence": "Visa korrekt bryggtemperatur och draggningstid för optimal smak.",
+    "person": "Dela din egen teceremoni och hur detta te berikar stunden."
+   }
+  },
+  {
+   "id": "lyx-cid-7",
+   "name": "Massageolja eller kroppslotion",
+   "emoji": "💆",
+   "karnytta": "Vårdar huden och möjliggör avslappnande massage och beröring.",
+   "interest": [
+    0.0,
+    0.0,
+    0.4,
+    0.7,
+    0.1,
+    0.8,
+    0.9
+   ],
+   "value_potential": [
+    0.1,
+    0.3,
+    0.4,
+    0.9
+   ],
+   "friction_risk": [
+    0.05,
+    0.0
+   ],
+   "ownership_saturation_prior": 0.4,
+   "price_min": 220.0,
+   "price_max": 580.0,
+   "parent_category_id": "lyx",
+   "saturation_group_id": "lyx-selfcare",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Beskriv texturen och doften när du överlämnar flaskan med värme.",
+    "research": "Förklara vilka närande oljor som ingår och deras effekt på huden.",
+    "competence": "Visa grundläggande massagetekniker för avslappning av spända muskler.",
+    "person": "Dela hur du själv använder produkten i din egenvård eller tillsammans med partner."
+   }
+  },
+  {
+   "id": "lyx-cid-8",
+   "name": "Exklusiv honung eller sylt",
+   "emoji": "🍯",
+   "karnytta": "Unik smakupplevelse från naturens skafferi som lyfter vardagliga stunder.",
+   "interest": [
+    0.6,
+    0.0,
+    0.2,
+    0.75,
+    0.3,
+    0.7,
+    0.8
+   ],
+   "value_potential": [
+    0.3,
+    0.5,
+    0.3,
+    0.85
+   ],
+   "friction_risk": [
+    0.0,
+    0.0
+   ],
+   "ownership_saturation_prior": 0.12,
+   "price_min": 95.0,
+   "price_max": 380.0,
+   "parent_category_id": "lyx",
+   "saturation_group_id": "lyx-food",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Berätta om ursprunget och vad som gör just denna honung eller sylt särskild.",
+    "research": "Förklara smaknyanserna och vilka rätter eller tillfällen den passar till.",
+    "competence": "Ge konkreta serverings- och kombineringstips för maximal njutning.",
+    "person": "Dela ditt eget favoritrecept eller stund där denna produkt spelar huvudrollen."
+   }
+  },
+  {
+   "id": "lyx-cid-9",
+   "name": "Lyxtvål eller handkräm",
+   "emoji": "🧼",
+   "karnytta": "Förädlar den dagliga hygienen till en njutbar sinnesupplevelse.",
+   "interest": [
+    0.0,
+    0.0,
+    0.5,
+    0.8,
+    0.1,
+    0.65,
+    0.75
+   ],
+   "value_potential": [
+    0.1,
+    0.3,
+    0.2,
+    0.85
+   ],
+   "friction_risk": [
+    0.0,
+    0.0
+   ],
+   "ownership_saturation_prior": 0.45,
+   "price_min": 120.0,
+   "price_max": 340.0,
+   "parent_category_id": "lyx",
+   "saturation_group_id": "lyx-selfcare",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Beskriv doften och känslan när du överlämnar produkten med omsorg.",
+    "research": "Förklara de naturliga ingredienserna och hur de vårdar huden varsamt.",
+    "competence": "Visa hur produkten används optimalt för bästa resultat och långsiktighet.",
+    "person": "Dela hur denna lilla lyx förändrat din dagliga rutin till något mer njutbart."
+   }
+  },
+  {
+   "id": "lyx-cid-10",
+   "name": "Premiumolivolja eller tryffelolja",
+   "emoji": "🫒",
+   "karnytta": "Lyfter matlagningen med intensiv smak och gourmetkänsla.",
+   "interest": [
+    0.85,
+    0.0,
+    0.3,
+    0.7,
+    0.6,
+    0.75,
+    0.8
+   ],
+   "value_potential": [
+    0.4,
+    0.6,
+    0.5,
+    0.8
+   ],
+   "friction_risk": [
+    0.0,
+    0.0
+   ],
+   "ownership_saturation_prior": 0.18,
+   "price_min": 180.0,
+   "price_max": 750.0,
+   "parent_category_id": "lyx",
+   "saturation_group_id": "lyx-food",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Berätta om olivlundens eller tryfflarnas ursprung när du överlämnar flaskan.",
+    "research": "Förklara smakprofilen och vilka rätter som verkligen får oljan att lysa.",
+    "competence": "Visa hur man använder oljan rätt för att bevara smaken och få maximal effekt.",
+    "person": "Dela ditt favoritrecept där denna olja är den hemliga ingrediensen."
+   }
+  },
+  {
+   "id": "kreativ-cid-1",
+   "name": "Akvarellset premium",
+   "emoji": "🎨",
+   "karnytta": "Högkvalitativa vattenfärger med penslar och akvarellpapper för måleriglädje",
+   "interest": [
+    0.2,
+    0.1,
+    0.3,
+    0.9,
+    0.4,
+    0.8,
+    0.7
+   ],
+   "value_potential": [
+    0.3,
+    0.7,
+    0.8,
+    0.9
+   ],
+   "friction_risk": [
+    0.2,
+    0.3
+   ],
+   "ownership_saturation_prior": 0.15,
+   "price_min": 450.0,
+   "price_max": 1800.0,
+   "parent_category_id": "kreativ",
+   "saturation_group_id": "kreativ-maleri",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa hur lätt setet packas för målning i naturen eller resor",
+    "research": "Förklara pigmentkvalitet och ljusäkthet för olika färger i setet",
+    "competence": "Demonstrera grundläggande akvarellteknik med våt-i-våt och lasering",
+    "person": "Berätta om mottagarens konstnärliga sida och färgkänsla du uppskattar"
+   }
+  },
+  {
+   "id": "kreativ-cid-2",
+   "name": "Symaskin nybörjare/medel",
+   "emoji": "🪡",
+   "karnytta": "Pålitlig symaskin för klädreparation, sömnadsprojekt och kreativt skapande",
+   "interest": [
+    0.1,
+    0.3,
+    0.8,
+    0.5,
+    0.3,
+    0.6,
+    0.4
+   ],
+   "value_potential": [
+    0.4,
+    0.6,
+    0.9,
+    0.7
+   ],
+   "friction_risk": [
+    0.5,
+    0.6
+   ],
+   "ownership_saturation_prior": 0.25,
+   "price_min": 1200.0,
+   "price_max": 3500.0,
+   "parent_category_id": "kreativ",
+   "saturation_group_id": "kreativ-textil",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Visa hur maskinen bärs säkert och förvaras kompakt i hemmet",
+    "research": "Förklara stygntyperna och hur trådspänning påverkar sömkvalitet",
+    "competence": "Sy första söm tillsammans och visa trådning och bobinbyte",
+    "person": "Lyfta mottagarens omtanke om hållbarhet och vilja att skapa själv"
+   }
+  },
+  {
+   "id": "kreativ-cid-3",
+   "name": "Kalligrafipennset",
+   "emoji": "✒️",
+   "karnytta": "Professionella kalligrafipennor med bläck för vacker handstil och lettering",
+   "interest": [
+    0.05,
+    0.15,
+    0.4,
+    0.95,
+    0.7,
+    0.7,
+    0.6
+   ],
+   "value_potential": [
+    0.2,
+    0.5,
+    0.8,
+    0.85
+   ],
+   "friction_risk": [
+    0.1,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.08,
+   "price_min": 350.0,
+   "price_max": 1200.0,
+   "parent_category_id": "kreativ",
+   "saturation_group_id": "kreativ-skrift",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Demonstrera hur pennorna förvaras säkert utan bläckläckage",
+    "research": "Förklara skillnaden mellan spetstyper och bläckets flödegenskaper",
+    "competence": "Visa grundläggande pennfattning och första bokstavsformer",
+    "person": "Uppmärksamma mottagarens precision och estetiska sinne för detaljer"
+   }
+  },
+  {
+   "id": "kreativ-cid-4",
+   "name": "Lerkärl keramikverktyg",
+   "emoji": "🏺",
+   "karnytta": "Komplett verktygssats för handbyggd keramik och lerskulptering",
+   "interest": [
+    0.15,
+    0.2,
+    0.6,
+    0.7,
+    0.5,
+    0.85,
+    0.5
+   ],
+   "value_potential": [
+    0.3,
+    0.6,
+    0.85,
+    0.8
+   ],
+   "friction_risk": [
+    0.35,
+    0.25
+   ],
+   "ownership_saturation_prior": 0.12,
+   "price_min": 280.0,
+   "price_max": 950.0,
+   "parent_category_id": "kreativ",
+   "saturation_group_id": "kreativ-skulptur",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa hur verktygen organiseras i etui för enkel åtkomst",
+    "research": "Förklara olika verktygs användning för textur, formning och finputsning",
+    "competence": "Demonstrera grundläggande platteknik eller enkel skålformning",
+    "person": "Bekräfta mottagarens tålamod och känsla för tredimensionellt skapande"
+   }
+  },
+  {
+   "id": "kreativ-cid-6",
+   "name": "Skissblock premium A4",
+   "emoji": "📓",
+   "karnytta": "Högkvalitativt teckningspapper för blyerts, kol, tusch och blandteknik",
+   "interest": [
+    0.05,
+    0.1,
+    0.5,
+    0.75,
+    0.3,
+    0.6,
+    0.5
+   ],
+   "value_potential": [
+    0.4,
+    0.4,
+    0.6,
+    0.8
+   ],
+   "friction_risk": [
+    0.15,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.35,
+   "price_min": 120.0,
+   "price_max": 380.0,
+   "parent_category_id": "kreativ",
+   "saturation_group_id": "kreativ-teckning",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa hur blocket passar i väska för teckning på språng",
+    "research": "Förklara pappersgramvikt och ytstruktur för olika tekniker",
+    "competence": "Uppmuntra dagliga skisser och visa värdet av processdokumentation",
+    "person": "Bekräfta mottagarens observationsförmåga och vilja att fånga ögonblick"
+   }
+  },
+  {
+   "id": "kreativ-cid-7",
+   "name": "Pärlsats smyckestillverkning",
+   "emoji": "📿",
+   "karnytta": "Varierat pärlsortiment med verktyg för att skapa unika smycken",
+   "interest": [
+    0.05,
+    0.15,
+    0.55,
+    0.85,
+    0.35,
+    0.75,
+    0.55
+   ],
+   "value_potential": [
+    0.2,
+    0.5,
+    0.7,
+    0.85
+   ],
+   "friction_risk": [
+    0.2,
+    0.3
+   ],
+   "ownership_saturation_prior": 0.22,
+   "price_min": 320.0,
+   "price_max": 1100.0,
+   "parent_category_id": "kreativ",
+   "saturation_group_id": "kreativ-smycke",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa hur pärlsorteringen håller ordning i förvaringslådan",
+    "research": "Förklara olika pärlmaterial, hållbarhet och kombineringsmöjligheter",
+    "competence": "Demonstrera grundläggande knutar och hur man fäster lås",
+    "person": "Uppmärksamma mottagarens stilkänsla och glädje i att skapa personliga gåvor"
+   }
+  },
+  {
+   "id": "kreativ-cid-8",
+   "name": "Screenprint startkit",
+   "emoji": "🖨️",
+   "karnytta": "Ramverk, färg och raklar för screentryck på textil och papper",
+   "interest": [
+    0.1,
+    0.4,
+    0.6,
+    0.8,
+    0.6,
+    0.75,
+    0.45
+   ],
+   "value_potential": [
+    0.35,
+    0.75,
+    0.85,
+    0.7
+   ],
+   "friction_risk": [
+    0.45,
+    0.5
+   ],
+   "ownership_saturation_prior": 0.09,
+   "price_min": 680.0,
+   "price_max": 2200.0,
+   "parent_category_id": "kreativ",
+   "saturation_group_id": "kreativ-tryck",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Visa hur ramar och färg förvaras plant och skyddas mot uttorkning",
+    "research": "Förklara maskering, färgblandning och hur exponering påverkar motivet",
+    "competence": "Demonstrera första enkla tryck och hur rakel hålls i rätt vinkel",
+    "person": "Bekräfta mottagarens grafiska öga och vilja att reproducera egna designer"
+   }
+  },
+  {
+   "id": "familj-cid-1",
+   "name": "Babybärare/bärsele",
+   "emoji": "👶",
+   "karnytta": "Frigör händerna och skapar närhet samtidigt som du kan röra dig fritt i vardagen",
+   "interest": [
+    0.1,
+    0.2,
+    0.8,
+    0.4,
+    0.3,
+    0.6,
+    0.3
+   ],
+   "value_potential": [
+    0.9,
+    0.4,
+    0.6,
+    0.8
+   ],
+   "friction_risk": [
+    0.3,
+    0.5
+   ],
+   "ownership_saturation_prior": 0.65,
+   "price_min": 400.0,
+   "price_max": 2200.0,
+   "parent_category_id": "familj",
+   "saturation_group_id": "familj-baby-essentials",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa hur bärselen justeras och fästs säkert för olika åldrar",
+    "research": "Dela med dig av ergonomiska fördelar och när olika modeller passar bäst",
+    "competence": "Demonstrera flera bärpositioner och hur man växlar mellan dem",
+    "person": "Berätta hur närhetsbärande stärkte er relation under första året"
+   }
+  },
+  {
+   "id": "familj-cid-2",
+   "name": "Barnmikroskop",
+   "emoji": "🔬",
+   "karnytta": "Väcker nyfikenhet och vetenskapligt tänkande genom att göra det osynliga synligt",
+   "interest": [
+    0.05,
+    0.75,
+    0.4,
+    0.3,
+    0.8,
+    0.85,
+    0.2
+   ],
+   "value_potential": [
+    0.3,
+    0.9,
+    0.8,
+    0.7
+   ],
+   "friction_risk": [
+    0.2,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.15,
+   "price_min": 350.0,
+   "price_max": 1800.0,
+   "parent_category_id": "familj",
+   "saturation_group_id": "familj-learning-tools",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Ha med några färdiga preparat att titta på direkt",
+    "research": "Förklara skillnaden mellan förstoringsgrader och vad barn kan upptäcka",
+    "competence": "Visa hur man förbereder egna preparat från trädgården eller köket",
+    "person": "Dela dina egna barndomsminnen av att upptäcka mikrovärldarna"
+   }
+  },
+  {
+   "id": "familj-cid-3",
+   "name": "Familjens brädspel (strategiskt)",
+   "emoji": "🎲",
+   "karnytta": "Skapar gemensam kvalitetstid och tränar strategiskt tänkande över generationer",
+   "interest": [
+    0.1,
+    0.3,
+    0.5,
+    0.5,
+    0.6,
+    0.9,
+    0.4
+   ],
+   "value_potential": [
+    0.2,
+    0.5,
+    0.7,
+    0.95
+   ],
+   "friction_risk": [
+    0.25,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.35,
+   "price_min": 250.0,
+   "price_max": 950.0,
+   "parent_category_id": "familj",
+   "saturation_group_id": "familj-shared-activities",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Spela en snabbversion tillsammans för att visa spelmekaniken",
+    "research": "Berätta om speltiden, ålderspassning och varför just detta spel engagerar",
+    "competence": "Dela strategiska tips och hur man kan anpassa svårighetsgraden",
+    "person": "Berätta om era mest minnesvärda spelkvällar och vad de betytt"
+   }
+  },
+  {
+   "id": "familj-cid-4",
+   "name": "Barnvagnsdyna (premium)",
+   "emoji": "🛏️",
+   "karnytta": "Förbättrar komfort och temperaturreglering för barnet under alla årstider",
+   "interest": [
+    0.05,
+    0.1,
+    0.7,
+    0.65,
+    0.2,
+    0.4,
+    0.7
+   ],
+   "value_potential": [
+    0.4,
+    0.5,
+    0.4,
+    0.85
+   ],
+   "friction_risk": [
+    0.15,
+    0.4
+   ],
+   "ownership_saturation_prior": 0.45,
+   "price_min": 450.0,
+   "price_max": 1600.0,
+   "parent_category_id": "familj",
+   "saturation_group_id": "familj-baby-essentials",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa hur dynan fästs och fungerar i olika vagn- och stolsmodeller",
+    "research": "Förklara material, tvättbarhet och hur den reglerar temperatur",
+    "competence": "Demonstrera hur man justerar för sommar respektive vinter",
+    "person": "Dela hur mycket bättre barnet sov och trivdes med rätt dyna"
+   }
+  },
+  {
+   "id": "familj-cid-5",
+   "name": "Barnkamera (tålig)",
+   "emoji": "📷",
+   "karnytta": "Låter barn dokumentera sin värld och utveckla kreativt seende på egna villkor",
+   "interest": [
+    0.1,
+    0.7,
+    0.5,
+    0.6,
+    0.5,
+    0.75,
+    0.3
+   ],
+   "value_potential": [
+    0.3,
+    0.6,
+    0.7,
+    0.8
+   ],
+   "friction_risk": [
+    0.2,
+    0.15
+   ],
+   "ownership_saturation_prior": 0.2,
+   "price_min": 300.0,
+   "price_max": 1200.0,
+   "parent_category_id": "familj",
+   "saturation_group_id": "familj-creative-tools",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa kamerans robusthet och hur enkelt gränssnittet är",
+    "research": "Förklara bildkvalitet, batterilivslängd och hur bilder överförs",
+    "competence": "Dela tips om hur man uppmuntrar barnets fotografiska kreativitet",
+    "person": "Berätta om de oväntat vackra eller roliga bilder ditt barn tagit"
+   }
+  },
+  {
+   "id": "familj-cid-6",
+   "name": "Utomhuskök för barn",
+   "emoji": "🏕️",
+   "karnytta": "Förvandlar trädgården till en kreativ lekplats för rollspel och motorikträning",
+   "interest": [
+    0.3,
+    0.15,
+    0.65,
+    0.55,
+    0.2,
+    0.8,
+    0.4
+   ],
+   "value_potential": [
+    0.5,
+    0.4,
+    0.5,
+    0.85
+   ],
+   "friction_risk": [
+    0.7,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.25,
+   "price_min": 800.0,
+   "price_max": 3500.0,
+   "parent_category_id": "familj",
+   "saturation_group_id": "familj-outdoor-play",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Hjälp till med montering och placering på bästa plats i trädgården",
+    "research": "Förklara material, vädertålighet och hur det växer med barnet",
+    "competence": "Visa hur man kompletterar med sand, vatten och naturmaterial",
+    "person": "Dela hur mycket tid barnen lekte ute efter att ni fick ert"
+   }
+  },
+  {
+   "id": "familj-cid-7",
+   "name": "Babysignspråksbok med illustrationer",
+   "emoji": "👋",
+   "karnytta": "Minskar frustration och stärker kommunikation innan talspråket utvecklats",
+   "interest": [
+    0.05,
+    0.2,
+    0.75,
+    0.4,
+    0.5,
+    0.7,
+    0.3
+   ],
+   "value_potential": [
+    0.3,
+    0.8,
+    0.85,
+    0.9
+   ],
+   "friction_risk": [
+    0.1,
+    0.05
+   ],
+   "ownership_saturation_prior": 0.3,
+   "price_min": 150.0,
+   "price_max": 450.0,
+   "parent_category_id": "familj",
+   "saturation_group_id": "familj-learning-tools",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa de viktigaste grundtecknen och hur tydligt de illustreras",
+    "research": "Förklara när man börjar, hur snabbt barn lär sig och forskning bakom",
+    "competence": "Demonstrera fem grundtecken och hur man integrerar dem i vardagen",
+    "person": "Berätta om första gången ert barn signerade och hur det förändrade kommunikationen"
+   }
+  },
+  {
+   "id": "familj-cid-8",
+   "name": "Familjetält (4-6 personer)",
+   "emoji": "⛺",
+   "karnytta": "Möjliggör naturupplevelser och äventyr som skapar bestående familjeband",
+   "interest": [
+    0.15,
+    0.3,
+    0.8,
+    0.4,
+    0.4,
+    0.9,
+    0.5
+   ],
+   "value_potential": [
+    0.8,
+    0.6,
+    0.7,
+    0.95
+   ],
+   "friction_risk": [
+    0.9,
+    0.3
+   ],
+   "ownership_saturation_prior": 0.4,
+   "price_min": 1500.0,
+   "price_max": 8500.0,
+   "parent_category_id": "familj",
+   "saturation_group_id": "familj-outdoor-gear",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Hjälp till att packa ner och visa hur kompakt det faktiskt blir",
+    "research": "Förklara tälttyp, väderbeständighet och hur många det passar bekvämt",
+    "competence": "Demonstrera uppsättning och dela tips för lyckad första campingtur",
+    "person": "Berätta om era bästa tältminnen och varför ni älskar att sova ute"
+   }
+  },
+  {
+   "id": "friluft-cid-1",
+   "name": "Termosmug för vandring",
+   "emoji": "🥤",
+   "karnytta": "Håller dryck varm/kall i timmar under utomhusaktiviteter, minskar engångsavfall",
+   "interest": [
+    0.1,
+    0.2,
+    0.8,
+    0.4,
+    0.2,
+    0.6,
+    0.5
+   ],
+   "value_potential": [
+    0.3,
+    0.4,
+    0.6,
+    0.7
+   ],
+   "friction_risk": [
+    0.2,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.5,
+   "price_min": 150.0,
+   "price_max": 600.0,
+   "parent_category_id": "friluft",
+   "saturation_group_id": "friluft-drinkware",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Fyll muggen med varm choklad innan ni åker och överlämna den dampande",
+    "research": "Berätta om isoleringstester du läst och varför just denna modell håller längst",
+    "competence": "Visa hur man förvärmer muggen och undviker kondens vid packandet",
+    "person": "Förklara hur du tänkt på deras favoritdryck vid vandringspauserna"
+   }
+  },
+  {
+   "id": "friluft-cid-2",
+   "name": "Kompakt campingkök",
+   "emoji": "🔥",
+   "karnytta": "Gör matlagning möjlig överallt utomhus, från enkla till avancerade rätter",
+   "interest": [
+    0.8,
+    0.5,
+    0.7,
+    0.3,
+    0.4,
+    0.8,
+    0.3
+   ],
+   "value_potential": [
+    0.4,
+    0.6,
+    0.7,
+    0.6
+   ],
+   "friction_risk": [
+    0.4,
+    0.3
+   ],
+   "ownership_saturation_prior": 0.3,
+   "price_min": 400.0,
+   "price_max": 2500.0,
+   "parent_category_id": "friluft",
+   "saturation_group_id": "friluft-cooking",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Ta med köket monterat och testa det tillsammans utomhus direkt",
+    "research": "Visa jämförelser av kokeffektivitet och bränsleförbrukning mellan olika modeller",
+    "competence": "Demonstrera säker användning och underhåll av ventiler och munstycken",
+    "person": "Nämn att du sett dem drömma om friluftsmat och vill göra det möjligt"
+   }
+  },
+  {
+   "id": "friluft-cid-3",
+   "name": "Vandringsstavar",
+   "emoji": "🥢",
+   "karnytta": "Avlastar knän och höfter, förbättrar balans och uthållighet på längre turer",
+   "interest": [
+    0.0,
+    0.1,
+    0.9,
+    0.2,
+    0.2,
+    0.7,
+    0.1
+   ],
+   "value_potential": [
+    0.2,
+    0.5,
+    0.7,
+    0.8
+   ],
+   "friction_risk": [
+    0.5,
+    0.4
+   ],
+   "ownership_saturation_prior": 0.25,
+   "price_min": 300.0,
+   "price_max": 1800.0,
+   "parent_category_id": "friluft",
+   "saturation_group_id": "friluft-hiking-gear",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Justera stavarna till perfekt höjd och gå en kort sträcka tillsammans",
+    "research": "Förklara studier om knäbelastningsreduktion och varför karbonfiber är värt priset",
+    "competence": "Visa korrekt gångteknik och handledsjustering för olika terränger",
+    "person": "Säg att du vill att de ska kunna vandra längre utan obehag"
+   }
+  },
+  {
+   "id": "friluft-cid-4",
+   "name": "Friluftsryggsäck 30-50L",
+   "emoji": "🎒",
+   "karnytta": "Bär utrustning ergonomiskt för flerdagarsturer, med vätskekompatibilitet och organisation",
+   "interest": [
+    0.0,
+    0.2,
+    0.9,
+    0.4,
+    0.3,
+    0.8,
+    0.2
+   ],
+   "value_potential": [
+    0.6,
+    0.6,
+    0.7,
+    0.7
+   ],
+   "friction_risk": [
+    0.6,
+    0.7
+   ],
+   "ownership_saturation_prior": 0.4,
+   "price_min": 800.0,
+   "price_max": 3500.0,
+   "parent_category_id": "friluft",
+   "saturation_group_id": "friluft-packs",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Packa ryggsäcken med exempel på vikter och justera alla remmar tillsammans",
+    "research": "Visa hur du valt modell baserat på deras kroppsbyggnad och vandringsmål",
+    "competence": "Demonstrera packningsordning och viktfördelning för optimal balans",
+    "person": "Förklara att du vill de ska kunna utforska längre utan ryggsmärta"
+   }
+  },
+  {
+   "id": "friluft-cid-5",
+   "name": "Pannlampa med hög lumen",
+   "emoji": "💡",
+   "karnytta": "Ger handsfree belysning för navigering, lägerarbete och nödsituationer utomhus",
+   "interest": [
+    0.0,
+    0.6,
+    0.8,
+    0.1,
+    0.4,
+    0.5,
+    0.2
+   ],
+   "value_potential": [
+    0.3,
+    0.6,
+    0.6,
+    0.5
+   ],
+   "friction_risk": [
+    0.1,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.35,
+   "price_min": 250.0,
+   "price_max": 1200.0,
+   "parent_category_id": "friluft",
+   "saturation_group_id": "friluft-lighting",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Testa lampan utomhus i skymning och visa olika ljuslägen direkt",
+    "research": "Förklara lumenjämförelser och batterilivstester du studerat för olika användningar",
+    "competence": "Visa hur man justerar vinkel och byter mellan rött och vitt ljus",
+    "person": "Säg att du vill de ska känna sig trygga vid kvällsvandringar"
+   }
+  },
+  {
+   "id": "friluft-cid-6",
+   "name": "Multifunktionsverktyg för friluft",
+   "emoji": "🔧",
+   "karnytta": "Ersätter många verktyg med ett kompakt redskap för reparationer och matlagning ute",
+   "interest": [
+    0.2,
+    0.4,
+    0.9,
+    0.3,
+    0.6,
+    0.4,
+    0.2
+   ],
+   "value_potential": [
+    0.2,
+    0.5,
+    0.7,
+    0.6
+   ],
+   "friction_risk": [
+    0.1,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.45,
+   "price_min": 300.0,
+   "price_max": 1500.0,
+   "parent_category_id": "friluft",
+   "saturation_group_id": "friluft-tools",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Visa varje funktion genom att lösa små praktiska problem tillsammans",
+    "research": "Berätta om materialval och varför denna modell håller i tuffa förhållanden",
+    "competence": "Demonstrera säker användning av kniv och såg samt underhållstips",
+    "person": "Förklara att du vill de ska känna sig självständiga på äventyr"
+   }
+  },
+  {
+   "id": "friluft-cid-7",
+   "name": "Vattentät packpåse",
+   "emoji": "💧",
+   "karnytta": "Skyddar kläder och elektronik från väta, håller ordning i packningen",
+   "interest": [
+    0.0,
+    0.1,
+    0.9,
+    0.2,
+    0.2,
+    0.4,
+    0.2
+   ],
+   "value_potential": [
+    0.4,
+    0.4,
+    0.6,
+    0.5
+   ],
+   "friction_risk": [
+    0.2,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.2,
+   "price_min": 150.0,
+   "price_max": 800.0,
+   "parent_category_id": "friluft",
+   "saturation_group_id": "friluft-storage",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Packa påsen med något värdefullt och doppa den i vatten tillsammans",
+    "research": "Visa tester av olika förseglingssystem och varför rulltopp är säkrast",
+    "competence": "Demonstrera korrekt rullningsteknik och hur man undviker läckage",
+    "person": "Säg att du vill skydda deras favoritsaker från oväder"
+   }
+  },
+  {
+   "id": "friluft-cid-8",
+   "name": "Sittkudde för utomhusbruk",
+   "emoji": "💺",
+   "karnytta": "Isolerar från kall mark, gör pauser bekvämare vid camping och picknick",
+   "interest": [
+    0.0,
+    0.1,
+    0.7,
+    0.3,
+    0.1,
+    0.7,
+    0.4
+   ],
+   "value_potential": [
+    0.2,
+    0.3,
+    0.5,
+    0.6
+   ],
+   "friction_risk": [
+    0.2,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.15,
+   "price_min": 100.0,
+   "price_max": 500.0,
+   "parent_category_id": "friluft",
+   "saturation_group_id": "friluft-comfort",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Ta med kudden på en kort utflykt och sitt tillsammans på kall sten",
+    "research": "Förklara R-värden för isolering och materialval för olika årstider",
+    "competence": "Visa hur man fäster kudden på ryggsäck och rengör den effektivt",
+    "person": "Säg att du vill de ska kunna njuta av naturen utan att frysa"
+   }
+  },
+  {
+   "id": "friluft-cid-9",
+   "name": "Fältflaska i rostfritt stål",
+   "emoji": "🍶",
+   "karnytta": "Hållbar vattenlösning som håller temperatur, passar både träning och friluftsliv",
+   "interest": [
+    0.0,
+    0.1,
+    0.8,
+    0.5,
+    0.1,
+    0.5,
+    0.4
+   ],
+   "value_potential": [
+    0.3,
+    0.3,
+    0.5,
+    0.7
+   ],
+   "friction_risk": [
+    0.3,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.55,
+   "price_min": 200.0,
+   "price_max": 700.0,
+   "parent_category_id": "friluft",
+   "saturation_group_id": "friluft-drinkware",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Fyll flaskan med isvatten och visa hur temperaturen håller i timmar",
+    "research": "Berätta om dubbelväggisolering och varför rostfritt är bättre än aluminium",
+    "competence": "Visa hur man rengör flaskan ordentligt och undviker lukt",
+    "person": "Förklara att du tänkt på deras hälsa och miljömedvetenhet"
+   }
+  },
+  {
+   "id": "dryck-cid-1",
+   "name": "Premiumkaffe från mikrorösteri",
+   "emoji": "☕",
+   "karnytta": "Förhöjer morgonritualen med komplex smak och hantverkskvalitet",
+   "interest": [
+    0.3,
+    0.1,
+    0.2,
+    0.6,
+    0.4,
+    0.7,
+    0.8
+   ],
+   "value_potential": [
+    0.2,
+    0.5,
+    0.3,
+    0.8
+   ],
+   "friction_risk": [
+    0.1,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.3,
+   "price_min": 120.0,
+   "price_max": 280.0,
+   "parent_category_id": "dryck-delikatess",
+   "saturation_group_id": "kaffe-premiumdryck",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Leverera med personligt brewingrecept för optimal extraktion",
+    "research": "Dela rösteriets historia och bönornas ursprungsresa",
+    "competence": "Demonstrera smakprofilen genom guidad cupping-session",
+    "person": "Koppla smaknoter till mottagarens favoritdessert eller minne"
+   }
+  },
+  {
+   "id": "dryck-cid-2",
+   "name": "Craft gin med botanicals",
+   "emoji": "🍸",
+   "karnytta": "Transformerar hemmadrinks till cocktailupplevelse med unik smakprofil",
+   "interest": [
+    0.2,
+    0.1,
+    0.1,
+    0.7,
+    0.5,
+    0.8,
+    0.9
+   ],
+   "value_potential": [
+    0.3,
+    0.6,
+    0.2,
+    0.9
+   ],
+   "friction_risk": [
+    0.2,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.2,
+   "price_min": 350.0,
+   "price_max": 750.0,
+   "parent_category_id": "dryck-delikatess",
+   "saturation_group_id": "alkohol-premium",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Inkludera tonic-matchning och garnish-kit för perfekt GT",
+    "research": "Berätta destilleriets filosofi och botanicalernas ursprung",
+    "competence": "Visa tre cocktailrecept som framhäver ginens karaktär",
+    "person": "Anpassa botanicals till mottagarens smakminnen från resor"
+   }
+  },
+  {
+   "id": "dryck-cid-3",
+   "name": "Japansk whisky",
+   "emoji": "🥃",
+   "karnytta": "Erbjuder raffinerad smakresa med balans mellan tradition och innovation",
+   "interest": [
+    0.1,
+    0.1,
+    0.1,
+    0.8,
+    0.6,
+    0.9,
+    0.95
+   ],
+   "value_potential": [
+    0.4,
+    0.7,
+    0.2,
+    0.9
+   ],
+   "friction_risk": [
+    0.2,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.15,
+   "price_min": 450.0,
+   "price_max": 1800.0,
+   "parent_category_id": "dryck-delikatess",
+   "saturation_group_id": "alkohol-premium",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Ge med provningsglas och droppe vatten för optimal öppning",
+    "research": "Dela destilleriets historia och Mizunara-ekens betydelse",
+    "competence": "Guida genom nosing-teknik och smakutveckling över tid",
+    "person": "Koppla whiskyn till mottagarens intresse för japansk kultur"
+   }
+  },
+  {
+   "id": "dryck-cid-4",
+   "name": "Ekologisk olivolja från enstaka gård",
+   "emoji": "🫒",
+   "karnytta": "Lyfter vardagsmat med fruktighet och pepprighet från färsk pressning",
+   "interest": [
+    0.7,
+    0.1,
+    0.3,
+    0.5,
+    0.3,
+    0.6,
+    0.7
+   ],
+   "value_potential": [
+    0.2,
+    0.6,
+    0.4,
+    0.7
+   ],
+   "friction_risk": [
+    0.2,
+    0.05
+   ],
+   "ownership_saturation_prior": 0.4,
+   "price_min": 180.0,
+   "price_max": 450.0,
+   "parent_category_id": "dryck-delikatess",
+   "saturation_group_id": "matlagning-premiumingrediens",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Inkludera surdegsbröd för omedelbar smakupplevelse tillsammans",
+    "research": "Berätta skördetidpunkt och olivsortens unika egenskaper",
+    "competence": "Visa tre användningar från dressing till finishing touch",
+    "person": "Koppla till mottagarens favoriträtt som förvandlas av oljan"
+   }
+  },
+  {
+   "id": "dryck-cid-5",
+   "name": "Hantverkschoklad från bean-to-bar",
+   "emoji": "🍫",
+   "karnytta": "Avslöjar kakaobönans komplexitet bortom industriell sötma",
+   "interest": [
+    0.4,
+    0.1,
+    0.2,
+    0.7,
+    0.5,
+    0.8,
+    0.85
+   ],
+   "value_potential": [
+    0.2,
+    0.7,
+    0.3,
+    0.8
+   ],
+   "friction_risk": [
+    0.05,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.25,
+   "price_min": 80.0,
+   "price_max": 220.0,
+   "parent_category_id": "dryck-delikatess",
+   "saturation_group_id": "delikatess-premium",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Ge med provningskarta för att upptäcka smaknoter systematiskt",
+    "research": "Dela kakaobönornas ursprung och chokladmästarens process",
+    "competence": "Guida genom temperaturens påverkan på smakupplevelsen",
+    "person": "Matcha kakaoprocent med mottagarens sötsug och äventyrslust"
+   }
+  },
+  {
+   "id": "dryck-cid-6",
+   "name": "Naturvin från liten producent",
+   "emoji": "🍷",
+   "karnytta": "Öppnar för levande, ofiltrerad vinupplevelse med terroirkaraktär",
+   "interest": [
+    0.3,
+    0.1,
+    0.1,
+    0.6,
+    0.6,
+    0.8,
+    0.85
+   ],
+   "value_potential": [
+    0.3,
+    0.7,
+    0.2,
+    0.9
+   ],
+   "friction_risk": [
+    0.2,
+    0.2
+   ],
+   "ownership_saturation_prior": 0.2,
+   "price_min": 200.0,
+   "price_max": 600.0,
+   "parent_category_id": "dryck-delikatess",
+   "saturation_group_id": "alkohol-premium",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Karaff medföljer för optimal syresättning och temperatur",
+    "research": "Berätta vinmakarens filosofi och spontanjäsningens magi",
+    "competence": "Visa hur vinet utvecklas i glaset över 30 minuter",
+    "person": "Matcha vinets vildhet med mottagarens nyfikenhet på autentiskt"
+   }
+  },
+  {
+   "id": "dryck-cid-7",
+   "name": "Tryffelolja med äkta tryffelbitar",
+   "emoji": "🍄",
+   "karnytta": "Adderar lyxig umami-dimension till enklaste pastarätter",
+   "interest": [
+    0.8,
+    0.05,
+    0.2,
+    0.6,
+    0.4,
+    0.7,
+    0.9
+   ],
+   "value_potential": [
+    0.2,
+    0.5,
+    0.5,
+    0.8
+   ],
+   "friction_risk": [
+    0.1,
+    0.05
+   ],
+   "ownership_saturation_prior": 0.15,
+   "price_min": 250.0,
+   "price_max": 650.0,
+   "parent_category_id": "dryck-delikatess",
+   "saturation_group_id": "matlagning-premiumingrediens",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Ge med färsk parmesan för omedelbar pasta-transformation",
+    "research": "Förklara skillnaden mellan vit och svart tryffels aromspektrum",
+    "competence": "Visa dosering och timing för att bevara tryffelns flyktiga aromer",
+    "person": "Koppla till mottagarens restaurangminne som nu går att återskapa"
+   }
+  },
+  {
+   "id": "dryck-cid-8",
+   "name": "Fermenterad honung med kryddor",
+   "emoji": "🍯",
+   "karnytta": "Förvandlar te och ost med probiotisk sötma och kryddig komplexitet",
+   "interest": [
+    0.5,
+    0.2,
+    0.3,
+    0.6,
+    0.5,
+    0.7,
+    0.75
+   ],
+   "value_potential": [
+    0.2,
+    0.6,
+    0.4,
+    0.7
+   ],
+   "friction_risk": [
+    0.1,
+    0.1
+   ],
+   "ownership_saturation_prior": 0.1,
+   "price_min": 140.0,
+   "price_max": 320.0,
+   "parent_category_id": "dryck-delikatess",
+   "saturation_group_id": "delikatess-premium",
+   "is_standalone_upgrade": true,
+   "boost_templates": {
+    "transport": "Inkludera träsked och användningsguide för optimal njutning",
+    "research": "Dela fermentationsprocessen och biodynariska biodlarens metod",
+    "competence": "Visa tre användningar från dryck till ostbricka",
+    "person": "Matcha kryddprofil med mottagarens favorit-tekombination"
+   }
+  },
+  {
+   "id": "dryck-cid-9",
+   "name": "Kombucha-startkit med SCOBY",
+   "emoji": "🫙",
+   "karnytta": "Startar hälsosam brygghobbby med oändliga smakvariation",
+   "interest": [
+    0.4,
+    0.3,
+    0.5,
+    0.3,
+    0.6,
+    0.7,
+    0.4
+   ],
+   "value_potential": [
+    0.3,
+    0.6,
+    0.7,
+    0.7
+   ],
+   "friction_risk": [
+    0.3,
+    0.3
+   ],
+   "ownership_saturation_prior": 0.1,
+   "price_min": 280.0,
+   "price_max": 550.0,
+   "parent_category_id": "dryck-delikatess",
+   "saturation_group_id": "matlagning-projekt",
+   "is_standalone_upgrade": false,
+   "boost_templates": {
+    "transport": "Ge med första bryggningen färdig att smaka direkt",
+    "research": "Dela SCOBY-kulturens symbios och fermentationens vetenskap",
+    "competence": "Guida genom första bryggcykeln med troubleshooting-tips",
+    "person": "Koppla till mottagarens nyfikenhet på hälsa och eget skapande"
+   }
+  }
+ ]
+}
