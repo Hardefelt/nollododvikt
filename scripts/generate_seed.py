@@ -67,13 +67,14 @@ def get_key():
     env = os.environ.get("OPENROUTER_API_KEY")
     if env:
         return env
-    try:
-        raw = subprocess.run(["bash", "-lc", "grep '^OPENROUTER_API_KEY=' /opt/data/.env | cut -d= -f2-"],
-                             capture_output=True, text=True).stdout.strip()
-        if raw:
-            return raw
-    except Exception:
-        pass
+    import pathlib
+    for p in (pathlib.Path.home() / ".env", pathlib.Path(".env")):
+        try:
+            for line in p.read_text(encoding="utf-8").splitlines():
+                if line.startswith("OPENROUTER_API_KEY="):
+                    return line.split("=", 1)[1].strip()
+        except OSError:
+            continue
     raise SystemExit("Ingen OPENROUTER_API_KEY hittad.")
 
 

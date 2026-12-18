@@ -111,9 +111,16 @@ def _read_key():
 
 
 def subprocess_grep_key():
-    import subprocess
-    return subprocess.run(["bash", "-lc", "grep '^OPENROUTER_API_KEY=' /opt/data/.env | cut -d= -f2-"],
-                          capture_output=True, text=True).stdout.strip()
+    import pathlib, os
+    for p in (pathlib.Path.home() / ".env", pathlib.Path(".env")):
+        if p.exists():
+            try:
+                for line in p.read_text(encoding="utf-8").splitlines():
+                    if line.startswith("OPENROUTER_API_KEY="):
+                        return line.split("=", 1)[1].strip()
+            except OSError:
+                continue
+    return os.environ.get("OPENROUTER_API_KEY", "")
 
 
 if __name__ == "__main__":
